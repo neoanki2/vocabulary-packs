@@ -1,0 +1,32 @@
+{
+  "capabilities" : [
+    "pronunciation",
+    "morphology",
+    "frequency",
+    "lexicon",
+    "corpus"
+  ],
+  "databaseFile" : "lexicon.sqlite",
+  "databaseSHA256" : "63c72f5597faed1f9f82d855468293e94932b8a7cd96f24da60ecb2f940cd075",
+  "entryCount" : 220668,
+  "format" : "neoanki-vocabulary-pack",
+  "formatVersion" : 2,
+  "hostLanguage" : "en",
+  "id" : "neoanki.dictionary.ja-en",
+  "languages" : [
+    "ja"
+  ],
+  "mediaFiles" : [
+
+  ],
+  "provenance" : {
+    "attribution" : "Electronic Dictionary Research and Development Group (EDRDG); pitch accents from Kanjium (mifunetoshiro) and UniDic (NINJAL); Tatoeba contributors and the Tanaka Corpus index; Wiktionary contributors via Kaikki.org (wiktextract); KFTT (Graham Neubig) from the NICT Japanese-English Bilingual Corpus of Wikipedia's Kyoto Articles; word frequencies from the BCCWJ short- and long-unit frequency lists, National Institute for Japanese Language and Linguistics (NINJAL)",
+    "license" : "JMdict CC BY-SA 4.0; Kanjium CC BY-SA 4.0; UniDic BSD 3-Clause (or LGPL/GPL); Tatoeba CC BY 2.0 FR (CC0 where marked); English Wiktionary CC BY-SA 4.0 and GFDL; KFTT CC BY-SA 3.0; BCCWJ frequency lists CC BY-NC-ND 3.0, free for research and educational use (non-commercial)",
+    "sourceID" : "neoanki-japanese",
+    "sourceName" : "JMdict, Kanjium, UniDic, Tatoeba (Tanaka Corpus), English Wiktionary (Kaikki.org), KFTT and BCCWJ",
+    "sourceURL" : "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+  },
+  "summary" : "JMdict English meanings and parts of speech; kana readings and Tokyo pitch accent (Kanjium, UniDic); sense-linked Tatoeba, English Wiktionary and KFTT examples with English translations; BCCWJ short- and long-unit word frequencies.",
+  "targetLanguage" : "ja",
+  "title" : "NeoAnki Japanese–English Dictionary"
+}

@@ -1,0 +1,84 @@
+# NeoAnki2 vocabulary packs
+
+Ready-made dictionary packs for [NeoAnki2](https://github.com/neoanki2/neoanki2). Each pack
+comes in two forms:
+
+- **Binary**: the compiled `.neovocab` pack the app installs. That is a `manifest.json` plus
+  `lexicon.sqlite`, published gzip-compressed.
+- **Plain text**: the same entries as JSONL, one entry per line, plus a metadata JSON file.
+  This is the input `neoanki-vocab compile` reads.
+
+Either form converts to the other with the `neoanki-vocab` tool in this repository. Compiling
+a pack's text gives back the published database byte for byte.
+
+## Download in the app
+
+On Mac, iPhone or iPad, open **Vocabulary Packs** and choose **Download Packs…**. The app reads
+[`catalog.json`](catalog.json) from this repository's `main` branch. It downloads the pack's
+release assets over HTTPS and checks every file's size and SHA-256. Then it installs the pack
+the same way as a pack imported from a file.
+
+## Packs
+
+| Pack | ID | Language → meanings | Entries | Version | Binary download | Text download |
+|---|---|---|---:|---|---:|---:|
+| NeoAnki English Dictionary | `neoanki.dictionary.en-en` | English → English | 763,075 | 2026.12.14 | 318 MB (405 MB installed) | 212 MB |
+| NeoAnki Japanese–English Dictionary | `neoanki.dictionary.ja-en` | Japanese → English | 220,668 | 2026.12.14 | 56 MB (80 MB installed) | 39 MB |
+| NeoAnki Ukrainian Dictionary | `neoanki.dictionary.uk-uk` | Ukrainian → Ukrainian | 197,916 | 2026.12.14 | 246 MB (350 MB installed) | 174 MB |
+
+Each pack version is a GitHub Release tagged `<id>-<version>`. Its assets are:
+
+| Asset | Contents |
+|---|---|
+| `<id>.manifest.json` | The pack manifest |
+| `<id>.lexicon.sqlite.gz` | The pack database, gzip |
+| `<id>.jsonl.gz` | Every entry as JSONL, gzip |
+| `<id>.metadata.json` | Everything `compile` needs besides the entries |
+
+[`packs/`](packs) keeps each current pack's manifest and metadata under review.
+
+**Licenses differ per pack, and some data is non-commercial or for personal use only.** Read
+[NOTICE.md](NOTICE.md) before you redistribute a pack or use it commercially.
+
+## Convert between text and binary
+
+The tool builds from NeoAnkiVocabularyKit, the app's own pack code, pinned in
+[`Package.swift`](Package.swift). It needs macOS 14 or later and Swift 6 (Xcode 16 or later).
+
+```sh
+swift build -c release --product neoanki-vocab
+tool=$(swift build -c release --show-bin-path)/neoanki-vocab
+
+# Binary → text
+gunzip -k neoanki.dictionary.ja-en.lexicon.sqlite.gz
+mkdir NeoAnki-Japanese-English.neovocab
+mv neoanki.dictionary.ja-en.lexicon.sqlite NeoAnki-Japanese-English.neovocab/lexicon.sqlite
+cp neoanki.dictionary.ja-en.manifest.json NeoAnki-Japanese-English.neovocab/manifest.json
+$tool export --pack NeoAnki-Japanese-English.neovocab --output ja-en.jsonl --metadata ja-en.metadata.json
+
+# Text → binary
+gunzip -k neoanki.dictionary.ja-en.jsonl.gz
+$tool compile --input neoanki.dictionary.ja-en.jsonl --metadata neoanki.dictionary.ja-en.metadata.json \
+  --output NeoAnki-Japanese-English.neovocab
+$tool validate --pack NeoAnki-Japanese-English.neovocab
+```
+
+`compile` reports whether the rebuilt database matches the one the metadata describes. Any
+command-line option overrides its metadata field. `swift run neoanki-vocab help` lists every
+command. The pack format and the JSONL schema are documented in NeoAnki2's
+[`docs/OFFLINE_VOCABULARY.md`](https://github.com/neoanki2/neoanki2/blob/main/docs/OFFLINE_VOCABULARY.md).
+The source recipes for these packs are in
+[`Tools/VocabularySources`](https://github.com/neoanki2/neoanki2/tree/main/Tools/VocabularySources).
+
+## Publish a pack
+
+```sh
+Scripts/stage-pack.sh PATH/TO/Pack.neovocab           # export, prove the round trip, compress into staged/
+python3 -I Scripts/catalog.py ID VERSION              # update catalog.json and packs/ from staged/
+gh release create ID-VERSION staged/ID.* --title "TITLE VERSION" --notes "..."
+git add catalog.json packs && git commit -m "Publish ID VERSION" && git push
+```
+
+Upload the release before you push the catalog, because the app follows `catalog.json` on
+`main` as soon as it changes. Keep the pack ID when you rebuild a pack, so the app offers the
+new version as an update to the installed one.

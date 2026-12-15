@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+staged/
+*.neovocab/
+*.jsonl
+*.jsonl.gz
+*.sqlite
+*.sqlite.gz

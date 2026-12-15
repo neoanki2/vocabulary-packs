@@ -1,0 +1,27 @@
+# Data sources and license terms
+
+These packs combine data from many sources, each under its own terms. The manifest of every
+pack carries the same text, and the app shows it before you download. Terms include
+non-commercial (NC), no-derivatives (ND) and share-alike (SA) licenses, plus sources whose
+terms are undeclared and that are marked for personal local use. Check the terms for your use
+before you redistribute a pack or build on it.
+
+The tool code in this repository wraps NeoAnki2's own pack code and has NeoAnki2's terms.
+
+## NeoAnki English Dictionary (`neoanki.dictionary.en-en`)
+
+**Sources:** Open English WordNet Community, derived from Princeton WordNet; Wiktionary contributors via Kaikki.org (wiktextract); SemCor 3.0, Princeton University, WordNet 3.0 mapping by Rada Mihalcea; Princeton WordNet Gloss Corpus; Tatoeba contributors; Wikipedia contributors, sentences from the Leipzig Corpora Collection (eng_wikipedia_2016_1M); Carnegie Mellon University Pronouncing Dictionary; Britfone by Jose Llarena; usage counts from the OANC word list by Lingevo and Princeton WordNet 3.1 SemCor; wordfreq by Robyn Speer, with SUBTLEX-US and SUBTLEX-UK by Marc Brysbaert et al., OpenSubtitles 2018, Google Books Ngrams, Wikipedia, the Leeds Internet Corpus, ParaCrawl, Reddit and Twitter
+
+**License terms:** Open English WordNet CC BY 4.0; English Wiktionary CC BY-SA 4.0 and GFDL; SemCor 3.0, Princeton WordNet Gloss Corpus and WordNet 3.1 SemCor counts (WordNet license); Tatoeba CC BY 2.0 FR (CC0 where marked); Wikipedia sentences CC BY-SA (Leipzig Corpora Collection); CMUdict BSD-style license; Britfone MIT; OANC word list by Lingevo (unrestricted use); wordfreq data CC BY-SA 4.0 (SUBTLEX is freely available data)
+
+## NeoAnki Japanese–English Dictionary (`neoanki.dictionary.ja-en`)
+
+**Sources:** Electronic Dictionary Research and Development Group (EDRDG); pitch accents from Kanjium (mifunetoshiro) and UniDic (NINJAL); Tatoeba contributors and the Tanaka Corpus index; Wiktionary contributors via Kaikki.org (wiktextract); KFTT (Graham Neubig) from the NICT Japanese-English Bilingual Corpus of Wikipedia's Kyoto Articles; word frequencies from the BCCWJ short- and long-unit frequency lists, National Institute for Japanese Language and Linguistics (NINJAL)
+
+**License terms:** JMdict CC BY-SA 4.0; Kanjium CC BY-SA 4.0; UniDic BSD 3-Clause (or LGPL/GPL); Tatoeba CC BY 2.0 FR (CC0 where marked); English Wiktionary CC BY-SA 4.0 and GFDL; KFTT CC BY-SA 3.0; BCCWJ frequency lists CC BY-NC-ND 3.0, free for research and educational use (non-commercial)
+
+## NeoAnki Ukrainian Dictionary (`neoanki.dictionary.uk-uk`)
+
+**Sources:** СУМ-11 (Інститут мовознавства НАН України) and the foreign-word, phraseological and mythology dictionaries from the StarDict Ukrainian bundle; Ukrainian Wiktionary contributors; ВЕСУМ/dict_uk by A. Rysin and contributors, via UniMorph; stress and heteronym data derived from ULIF «Словники України» (lang-uk); ipa-uk (lang-uk); Montreal Forced Aligner Ukrainian dictionary; English Wiktionary contributors via Kaikki.org (Ukrainian text, forms, tags and IPA only); Tatoeba contributors; Universal Dependencies UD Ukrainian-IU and ParlaMint; BRUK (brown-uk); Leipzig Corpora Collection (Universität Leipzig); Ukrainian Wikiquote and Wikisource contributors; Ukrainian Wikipedia contributors and the fiction libraries collected in UberText 2.0 (D. Chaplynskyi, lang-uk)
+
+**License terms:** Personal local use only. Mixed terms: СУМ-11 and StarDict dictionaries undeclared; Wiktionary, Wikiquote, Wikisource and Wikipedia CC BY-SA 4.0; ВЕСУМ CC BY-NC-SA 4.0 (non-commercial); UD Ukrainian-IU and BRUK CC BY-NC-SA 4.0 (non-commercial); UD ParlaMint CC BY-SA 4.0; Tatoeba CC BY 2.0 FR; Leipzig CC BY 4.0; MFA CC BY 4.0; ipa-uk MIT; stress dictionaries undeclared; UberText 2 frequencies and fiction sentences under its research/fair-use terms (fiction is third-party copyrighted text)
