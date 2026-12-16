@@ -20,6 +20,12 @@ The `neoanki2` submodule and `Scripts/neoanki-vocab` run NeoAnki2's own pack cod
 
 **License terms:** JMdict CC BY-SA 4.0; Kanjium CC BY-SA 4.0; UniDic BSD 3-Clause (or LGPL/GPL); Tatoeba CC BY 2.0 FR (CC0 where marked); English Wiktionary CC BY-SA 4.0 and GFDL; KFTT CC BY-SA 3.0; BCCWJ frequency lists CC BY-NC-ND 3.0, free for research and educational use (non-commercial)
 
+## NeoAnki Spanish–English Dictionary (`neoanki.dictionary.es-en`)
+
+**Sources:** Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Spanish-AnCora (CLiC, Universitat de Barcelona)
+
+**License terms:** English Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Spanish-AnCora CC BY 4.0
+
 ## NeoAnki Ukrainian Dictionary (`neoanki.dictionary.uk-uk`)
 
 **Sources:** СУМ-11 (Інститут мовознавства НАН України) and the foreign-word, phraseological and mythology dictionaries from the StarDict Ukrainian bundle; Ukrainian Wiktionary contributors; ВЕСУМ/dict_uk by A. Rysin and contributors, via UniMorph; stress and heteronym data derived from ULIF «Словники України» (lang-uk); ipa-uk (lang-uk); Montreal Forced Aligner Ukrainian dictionary; English Wiktionary contributors via Kaikki.org (Ukrainian text, forms, tags and IPA only); Tatoeba contributors; Universal Dependencies UD Ukrainian-IU and ParlaMint; BRUK (brown-uk); Leipzig Corpora Collection (Universität Leipzig); Ukrainian Wikiquote and Wikisource contributors; Ukrainian Wikipedia contributors and the fiction libraries collected in UberText 2.0 (D. Chaplynskyi, lang-uk)

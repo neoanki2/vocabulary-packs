@@ -56,6 +56,59 @@
       }
     },
     {
+      "id": "neoanki.dictionary.es-en",
+      "title": "NeoAnki Spanish–English Dictionary",
+      "summary": "English meanings, parts of speech and noun genders from English Wiktionary; IPA; inflected and variant forms; Wiktionary usage examples and quotations with English translations; Tatoeba sentences with every English translation, linked to the sense their English names; Europarl sentence pairs for entries with few other examples; wordfreq word frequencies split between homographs by UD Spanish-AnCora.",
+      "targetLanguage": "es",
+      "hostLanguage": "en",
+      "languages": [
+        "es"
+      ],
+      "capabilities": [
+        "corpus",
+        "frequency",
+        "lexicon",
+        "morphology",
+        "pronunciation"
+      ],
+      "packFormatVersion": 2,
+      "version": "2026.12.16",
+      "entryCount": 128527,
+      "license": "English Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Spanish-AnCora CC BY 4.0",
+      "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Spanish-AnCora (CLiC, Universitat de Barcelona)",
+      "sourceURL": "https://kaikki.org/dictionary/Spanish/",
+      "databaseSHA256": "6a54f47588ed57a454572ff81bfe5a9d0096221d75f80e20022bed51fc610295",
+      "files": [
+        {
+          "path": "manifest.json",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16/neoanki.dictionary.es-en.manifest.json",
+          "size": 1856,
+          "sha256": "d865825684e67789d9ca32ba06b7a46795bbc26a5a1b04760810cb8b2da9b0c0",
+          "compression": "none"
+        },
+        {
+          "path": "lexicon.sqlite",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16/neoanki.dictionary.es-en.lexicon.sqlite.gz",
+          "size": 111030272,
+          "sha256": "6a54f47588ed57a454572ff81bfe5a9d0096221d75f80e20022bed51fc610295",
+          "compression": "gzip",
+          "compressedSize": 76244449,
+          "compressedSHA256": "516a5e8e2f1fe8d0b3aee08017f5ebd7cce51bb0f6729037130da315897d79c2"
+        }
+      ],
+      "text": {
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16/neoanki.dictionary.es-en.jsonl.gz",
+        "size": 703161519,
+        "sha256": "645605373cf66330926d081854f8713df66adf7273becae280fce41fd49231b7",
+        "compression": "gzip",
+        "compressedSize": 53812636,
+        "compressedSHA256": "9d1c3e4d73474e73c295e1030288f430f98b8652af7923e7152d7c2d316c291a",
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16/neoanki.dictionary.es-en.metadata.json",
+        "metadataSize": 1831,
+        "metadataSHA256": "92d5fa1c0aed3091925d8fb067242374d012329fdcef8eefa2cf6286a320d057"
+      }
+    },
+    {
       "id": "neoanki.dictionary.ja-en",
       "title": "NeoAnki Japanese–English Dictionary",
       "summary": "JMdict English meanings and parts of speech; kana readings and Tokyo pitch accent (Kanjium, UniDic); sense-linked Tatoeba, English Wiktionary and KFTT examples with English translations; BCCWJ short- and long-unit word frequencies.",

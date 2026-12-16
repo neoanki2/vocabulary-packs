@@ -16,7 +16,7 @@ out=staged
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 mkdir -p "$out"
-rm -f "$out/$id".*
+rm -f -- "$out/$id".*(N)
 "$tool" export --pack "$pack" --output "$work/$id.jsonl" --metadata "$out/$id.metadata.json"
 "$tool" compile --input "$work/$id.jsonl" --metadata "$out/$id.metadata.json" --output "$work/$id.neovocab"
 cmp "$pack/$database" "$work/$id.neovocab/$database"

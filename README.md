@@ -23,6 +23,7 @@ the same way as a pack imported from a file.
 | Pack | ID | Language → meanings | Entries | Version | Binary download | Text download |
 |---|---|---|---:|---|---:|---:|
 | NeoAnki English Dictionary | `neoanki.dictionary.en-en` | English → English | 763,075 | 2026.12.14 | 318 MB (405 MB installed) | 212 MB |
+| NeoAnki Spanish–English Dictionary | `neoanki.dictionary.es-en` | Spanish → English | 128,527 | 2026.12.16 | 76 MB (111 MB installed) | 54 MB |
 | NeoAnki Japanese–English Dictionary | `neoanki.dictionary.ja-en` | Japanese → English | 220,668 | 2026.12.14 | 56 MB (80 MB installed) | 39 MB |
 | NeoAnki Ukrainian Dictionary | `neoanki.dictionary.uk-uk` | Ukrainian → Ukrainian | 197,916 | 2026.12.14 | 246 MB (350 MB installed) | 174 MB |
 
