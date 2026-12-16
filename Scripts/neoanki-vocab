@@ -1,0 +1,10 @@
+#!/bin/zsh
+# Runs NeoAnki2's `neoanki-vocab` pack tool from the `neoanki2` submodule, which pins the app
+# revision these packs were published with, so `compile` reproduces the published databases
+# byte for byte. Needs macOS 14 or later and Swift 6. `Scripts/neoanki-vocab help` lists every
+# command.
+set -euo pipefail
+app=${0:A:h:h}/neoanki2
+[[ -f $app/Package.swift ]] || git -C "${0:A:h:h}" submodule update --init neoanki2
+swift build --package-path "$app" -c release --product neoanki-vocab >&2
+exec "$(swift build --package-path "$app" -c release --show-bin-path)/neoanki-vocab" "$@"

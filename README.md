@@ -42,25 +42,25 @@ Each pack version is a GitHub Release tagged `<id>-<version>`. Its assets are:
 
 ## Convert between text and binary
 
-The tool builds from NeoAnkiVocabularyKit, the app's own pack code, pinned in
-[`Package.swift`](Package.swift). It needs macOS 14 or later and Swift 6 (Xcode 16 or later).
+`Scripts/neoanki-vocab` builds and runs NeoAnki2's own pack tool from the `neoanki2` submodule.
+The submodule pins the app revision these packs were published with. It needs macOS 14 or
+later and Swift 6 (Xcode 16 or later). Clone with the submodule:
 
 ```sh
-swift build -c release --product neoanki-vocab
-tool=$(swift build -c release --show-bin-path)/neoanki-vocab
-
-# Binary → text
-gunzip -k neoanki.dictionary.ja-en.lexicon.sqlite.gz
-mkdir NeoAnki-Japanese-English.neovocab
-mv neoanki.dictionary.ja-en.lexicon.sqlite NeoAnki-Japanese-English.neovocab/lexicon.sqlite
-cp neoanki.dictionary.ja-en.manifest.json NeoAnki-Japanese-English.neovocab/manifest.json
-$tool export --pack NeoAnki-Japanese-English.neovocab --output ja-en.jsonl --metadata ja-en.metadata.json
+git clone --recursive https://github.com/neoanki2/vocabulary-packs.git
+cd vocabulary-packs
 
 # Text → binary
 gunzip -k neoanki.dictionary.ja-en.jsonl.gz
-$tool compile --input neoanki.dictionary.ja-en.jsonl --metadata neoanki.dictionary.ja-en.metadata.json \
-  --output NeoAnki-Japanese-English.neovocab
-$tool validate --pack NeoAnki-Japanese-English.neovocab
+Scripts/neoanki-vocab compile --input neoanki.dictionary.ja-en.jsonl \
+  --metadata neoanki.dictionary.ja-en.metadata.json --output NeoAnki-Japanese-English.neovocab
+Scripts/neoanki-vocab validate --pack NeoAnki-Japanese-English.neovocab
+
+# Binary → text
+mkdir Pack.neovocab
+gunzip -c neoanki.dictionary.ja-en.lexicon.sqlite.gz > Pack.neovocab/lexicon.sqlite
+cp neoanki.dictionary.ja-en.manifest.json Pack.neovocab/manifest.json
+Scripts/neoanki-vocab export --pack Pack.neovocab --output ja-en.jsonl --metadata ja-en.metadata.json
 ```
 
 `compile` reports whether the rebuilt database matches the one the metadata describes. Any
@@ -81,4 +81,5 @@ git add catalog.json packs && git commit -m "Publish ID VERSION" && git push
 
 Upload the release before you push the catalog, because the app follows `catalog.json` on
 `main` as soon as it changes. Keep the pack ID when you rebuild a pack, so the app offers the
-new version as an update to the installed one.
+new version as an update to the installed one. If the app's pack code changed, move the
+submodule to that app revision first: `git -C neoanki2 checkout REVISION && git add neoanki2`.

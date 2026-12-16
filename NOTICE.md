@@ -6,7 +6,7 @@ non-commercial (NC), no-derivatives (ND) and share-alike (SA) licenses, plus sou
 terms are undeclared and that are marked for personal local use. Check the terms for your use
 before you redistribute a pack or build on it.
 
-The tool code in this repository wraps NeoAnki2's own pack code and has NeoAnki2's terms.
+The `neoanki2` submodule and `Scripts/neoanki-vocab` run NeoAnki2's own pack code, under NeoAnki2's terms.
 
 ## NeoAnki English Dictionary (`neoanki.dictionary.en-en`)
 

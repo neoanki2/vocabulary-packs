@@ -9,8 +9,7 @@ set -euo pipefail
 pack=${1:?usage: Scripts/stage-pack.sh PATH/TO/Pack.neovocab}
 root=${0:A:h:h}
 cd "$root"
-swift build -c release --product neoanki-vocab >/dev/null
-tool=$(swift build -c release --show-bin-path)/neoanki-vocab
+tool=Scripts/neoanki-vocab
 id=$(python3 -I -c 'import json,sys; print(json.load(open(sys.argv[1]))["id"])' "$pack/manifest.json")
 database=$(python3 -I -c 'import json,sys; print(json.load(open(sys.argv[1]))["databaseFile"])' "$pack/manifest.json")
 out=staged

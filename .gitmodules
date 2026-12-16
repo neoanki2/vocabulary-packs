@@ -1,0 +1,3 @@
+[submodule "neoanki2"]
+	path = neoanki2
+	url = https://github.com/neoanki2/neoanki2.git

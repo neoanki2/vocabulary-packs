@@ -1,0 +1,164 @@
+{
+  "format": "neoanki-vocabulary-catalog",
+  "formatVersion": 1,
+  "packs": [
+    {
+      "id": "neoanki.dictionary.en-en",
+      "title": "NeoAnki English Dictionary",
+      "summary": "English meanings, examples and quotations from Open English WordNet 2025 and English Wiktionary; sense-tagged SemCor sentences and WordNet Gloss Corpus uses; Tatoeba and Wikipedia sentences for single-sense words; IPA by accent and enPR; CMUdict US and Britfone UK pronunciations; inflections; OANC and wordfreq word frequencies.",
+      "targetLanguage": "en",
+      "hostLanguage": "en",
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "corpus",
+        "frequency",
+        "lexicon",
+        "morphology",
+        "pronunciation"
+      ],
+      "packFormatVersion": 2,
+      "version": "2026.12.14",
+      "entryCount": 763075,
+      "license": "Open English WordNet CC BY 4.0; English Wiktionary CC BY-SA 4.0 and GFDL; SemCor 3.0, Princeton WordNet Gloss Corpus and WordNet 3.1 SemCor counts (WordNet license); Tatoeba CC BY 2.0 FR (CC0 where marked); Wikipedia sentences CC BY-SA (Leipzig Corpora Collection); CMUdict BSD-style license; Britfone MIT; OANC word list by Lingevo (unrestricted use); wordfreq data CC BY-SA 4.0 (SUBTLEX is freely available data)",
+      "attribution": "Open English WordNet Community, derived from Princeton WordNet; Wiktionary contributors via Kaikki.org (wiktextract); SemCor 3.0, Princeton University, WordNet 3.0 mapping by Rada Mihalcea; Princeton WordNet Gloss Corpus; Tatoeba contributors; Wikipedia contributors, sentences from the Leipzig Corpora Collection (eng_wikipedia_2016_1M); Carnegie Mellon University Pronouncing Dictionary; Britfone by Jose Llarena; usage counts from the OANC word list by Lingevo and Princeton WordNet 3.1 SemCor; wordfreq by Robyn Speer, with SUBTLEX-US and SUBTLEX-UK by Marc Brysbaert et al., OpenSubtitles 2018, Google Books Ngrams, Wikipedia, the Leeds Internet Corpus, ParaCrawl, Reddit and Twitter",
+      "sourceURL": "https://en-word.net/downloads",
+      "databaseSHA256": "dfe579ca0a98402d0ab544b2ac00fe89689fcab47a37d8e5b6c332041f10ed5f",
+      "files": [
+        {
+          "path": "manifest.json",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.14/neoanki.dictionary.en-en.manifest.json",
+          "size": 2320,
+          "sha256": "bdecf982fc4e63b05258ab7228946008f718a3896c7b7a181c63998165979411",
+          "compression": "none"
+        },
+        {
+          "path": "lexicon.sqlite",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.14/neoanki.dictionary.en-en.lexicon.sqlite.gz",
+          "size": 405209088,
+          "sha256": "dfe579ca0a98402d0ab544b2ac00fe89689fcab47a37d8e5b6c332041f10ed5f",
+          "compression": "gzip",
+          "compressedSize": 318225541,
+          "compressedSHA256": "bcd8a7ff1e1cf1029a7f480ef481c4ecb2d58633baac6dd77f87b73f26ff7d25"
+        }
+      ],
+      "text": {
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.14/neoanki.dictionary.en-en.jsonl.gz",
+        "size": 1181485854,
+        "sha256": "451405211179ff01d2710d08bec2ada1435abb17af1bd5a5cd7424ee4d36cfbc",
+        "compression": "gzip",
+        "compressedSize": 211627882,
+        "compressedSHA256": "c96edb60cc1d8cf928dc1a80fbb5a18f6863327ed7062a1f31ad752172a77e9a",
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.14/neoanki.dictionary.en-en.metadata.json",
+        "metadataSize": 2295,
+        "metadataSHA256": "29c875084f2f91c0030cd6c9585b7778bb7d8d5770c4376f5c5ff4590abde4db"
+      }
+    },
+    {
+      "id": "neoanki.dictionary.ja-en",
+      "title": "NeoAnki Japanese–English Dictionary",
+      "summary": "JMdict English meanings and parts of speech; kana readings and Tokyo pitch accent (Kanjium, UniDic); sense-linked Tatoeba, English Wiktionary and KFTT examples with English translations; BCCWJ short- and long-unit word frequencies.",
+      "targetLanguage": "ja",
+      "hostLanguage": "en",
+      "languages": [
+        "ja"
+      ],
+      "capabilities": [
+        "corpus",
+        "frequency",
+        "lexicon",
+        "morphology",
+        "pronunciation"
+      ],
+      "packFormatVersion": 2,
+      "version": "2026.12.14",
+      "entryCount": 220668,
+      "license": "JMdict CC BY-SA 4.0; Kanjium CC BY-SA 4.0; UniDic BSD 3-Clause (or LGPL/GPL); Tatoeba CC BY 2.0 FR (CC0 where marked); English Wiktionary CC BY-SA 4.0 and GFDL; KFTT CC BY-SA 3.0; BCCWJ frequency lists CC BY-NC-ND 3.0, free for research and educational use (non-commercial)",
+      "attribution": "Electronic Dictionary Research and Development Group (EDRDG); pitch accents from Kanjium (mifunetoshiro) and UniDic (NINJAL); Tatoeba contributors and the Tanaka Corpus index; Wiktionary contributors via Kaikki.org (wiktextract); KFTT (Graham Neubig) from the NICT Japanese-English Bilingual Corpus of Wikipedia's Kyoto Articles; word frequencies from the BCCWJ short- and long-unit frequency lists, National Institute for Japanese Language and Linguistics (NINJAL)",
+      "sourceURL": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+      "databaseSHA256": "63c72f5597faed1f9f82d855468293e94932b8a7cd96f24da60ecb2f940cd075",
+      "files": [
+        {
+          "path": "manifest.json",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.14/neoanki.dictionary.ja-en.manifest.json",
+          "size": 1826,
+          "sha256": "45f9c6975ab68c5a7e4293655c8a2aeac8145c9a40cee095640c9934ce6768c8",
+          "compression": "none"
+        },
+        {
+          "path": "lexicon.sqlite",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.14/neoanki.dictionary.ja-en.lexicon.sqlite.gz",
+          "size": 80334848,
+          "sha256": "63c72f5597faed1f9f82d855468293e94932b8a7cd96f24da60ecb2f940cd075",
+          "compression": "gzip",
+          "compressedSize": 56225189,
+          "compressedSHA256": "e0246a63de531e4bf6b1f96e94013e950a08902b3e3ea7211171abc8242f74fc"
+        }
+      ],
+      "text": {
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.14/neoanki.dictionary.ja-en.jsonl.gz",
+        "size": 533381922,
+        "sha256": "d03fcb5e37fe932e31336f11029cb6d2e814a67512f04b1a2020720cdc73d5f0",
+        "compression": "gzip",
+        "compressedSize": 39428115,
+        "compressedSHA256": "72b8b85e07b3505fea196d60587a89561b33f458bed6acf899d5b8016bf050b1",
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.14/neoanki.dictionary.ja-en.metadata.json",
+        "metadataSize": 1801,
+        "metadataSHA256": "ac0fa4782f0a247d9fcec2270fe3b0d21b133a59be39f9e910fb522e3f13f3b8"
+      }
+    },
+    {
+      "id": "neoanki.dictionary.uk-uk",
+      "title": "NeoAnki Ukrainian Dictionary",
+      "summary": "Ukrainian meanings from СУМ-11, Ukrainian Wiktionary and the dictionaries of foreign words, phraseology and ancient mythology; every ВЕСУМ form with its grammar and stress (dictionary stress, or a labelled grammar rule where Ukrainian fixes it); stress variants, IPA and MFA phones; literary, Wiktionary and corpus examples (Tatoeba, UD, BRUK, Leipzig, Wikiquote, Wikisource, UberText 2 fiction and Wikipedia) with exact cloze targets; UberText 2 frequencies.",
+      "targetLanguage": "uk",
+      "hostLanguage": "uk",
+      "languages": [
+        "uk"
+      ],
+      "capabilities": [
+        "corpus",
+        "frequency",
+        "lexicon",
+        "morphology",
+        "pronunciation"
+      ],
+      "packFormatVersion": 2,
+      "version": "2026.12.14",
+      "entryCount": 197916,
+      "license": "Personal local use only. Mixed terms: СУМ-11 and StarDict dictionaries undeclared; Wiktionary, Wikiquote, Wikisource and Wikipedia CC BY-SA 4.0; ВЕСУМ CC BY-NC-SA 4.0 (non-commercial); UD Ukrainian-IU and BRUK CC BY-NC-SA 4.0 (non-commercial); UD ParlaMint CC BY-SA 4.0; Tatoeba CC BY 2.0 FR; Leipzig CC BY 4.0; MFA CC BY 4.0; ipa-uk MIT; stress dictionaries undeclared; UberText 2 frequencies and fiction sentences under its research/fair-use terms (fiction is third-party copyrighted text)",
+      "attribution": "СУМ-11 (Інститут мовознавства НАН України) and the foreign-word, phraseological and mythology dictionaries from the StarDict Ukrainian bundle; Ukrainian Wiktionary contributors; ВЕСУМ/dict_uk by A. Rysin and contributors, via UniMorph; stress and heteronym data derived from ULIF «Словники України» (lang-uk); ipa-uk (lang-uk); Montreal Forced Aligner Ukrainian dictionary; English Wiktionary contributors via Kaikki.org (Ukrainian text, forms, tags and IPA only); Tatoeba contributors; Universal Dependencies UD Ukrainian-IU and ParlaMint; BRUK (brown-uk); Leipzig Corpora Collection (Universität Leipzig); Ukrainian Wikiquote and Wikisource contributors; Ukrainian Wikipedia contributors and the fiction libraries collected in UberText 2.0 (D. Chaplynskyi, lang-uk)",
+      "databaseSHA256": "711174b4071a5dab78a7248f0eff0f70c2fd921511f4546796b0c6acba02a8be",
+      "files": [
+        {
+          "path": "manifest.json",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.14/neoanki.dictionary.uk-uk.manifest.json",
+          "size": 2988,
+          "sha256": "c5320a0a330af10780ac4dde06f1a8b10f35e972e7063e0e87a8662214eb4d5c",
+          "compression": "none"
+        },
+        {
+          "path": "lexicon.sqlite",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.14/neoanki.dictionary.uk-uk.lexicon.sqlite.gz",
+          "size": 350068736,
+          "sha256": "711174b4071a5dab78a7248f0eff0f70c2fd921511f4546796b0c6acba02a8be",
+          "compression": "gzip",
+          "compressedSize": 245540450,
+          "compressedSHA256": "cb7c27abe5d595e447972f5af9be28050f00942b5322efce67a7fe6d76157b62"
+        }
+      ],
+      "text": {
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.14/neoanki.dictionary.uk-uk.jsonl.gz",
+        "size": 1414950364,
+        "sha256": "f6a35df92d8c4012fda6013c2f2003a5a4faf5eddbede86c1d8eda7b0c33137b",
+        "compression": "gzip",
+        "compressedSize": 173753221,
+        "compressedSHA256": "e2ac13503144aaf200d7c432a6580988bed9f2308e6272a8316a8ee744f1e21a",
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.14/neoanki.dictionary.uk-uk.metadata.json",
+        "metadataSize": 2963,
+        "metadataSHA256": "e84ec1917e00e000f1a1f7dc857f4380fa4c2364552748848c5c6756486b2e45"
+      }
+    }
+  ]
+}
