@@ -1,10 +1,10 @@
 # Data sources and license terms
 
 These packs combine data from many sources, each under its own terms. The manifest of every
-pack carries the same text, and the app shows it before you download. Terms include
-non-commercial (NC), no-derivatives (ND) and share-alike (SA) licenses, plus sources whose
-terms are undeclared and that are marked for personal local use. Check the terms for your use
-before you redistribute a pack or build on it.
+pack carries the same text, as does its entry in `catalog.json`; the app links each pack to
+its source. Terms include non-commercial (NC), no-derivatives (ND) and share-alike (SA)
+licenses, plus sources whose terms are undeclared and that are marked for personal local use.
+Check the terms for your use before you redistribute a pack or build on it.
 
 The `neoanki2` submodule and `Scripts/neoanki-vocab` run NeoAnki2's own pack code, under NeoAnki2's terms.
 
@@ -55,3 +55,21 @@ The `neoanki2` submodule and `Scripts/neoanki-vocab` run NeoAnki2's own pack cod
 **Sources:** СУМ-11 (Інститут мовознавства НАН України) and the foreign-word, phraseological and mythology dictionaries from the StarDict Ukrainian bundle; Ukrainian Wiktionary contributors; ВЕСУМ/dict_uk by A. Rysin and contributors, via UniMorph; stress and heteronym data derived from ULIF «Словники України» (lang-uk); ipa-uk (lang-uk); Montreal Forced Aligner Ukrainian dictionary; English Wiktionary contributors via Kaikki.org (Ukrainian text, forms, tags and IPA only); Tatoeba contributors; Universal Dependencies UD Ukrainian-IU and ParlaMint; BRUK (brown-uk); Leipzig Corpora Collection (Universität Leipzig); Ukrainian Wikiquote and Wikisource contributors; Ukrainian Wikipedia contributors and the fiction libraries collected in UberText 2.0 (D. Chaplynskyi, lang-uk)
 
 **License terms:** Personal local use only. Mixed terms: СУМ-11 and StarDict dictionaries undeclared; Wiktionary, Wikiquote, Wikisource and Wikipedia CC BY-SA 4.0; ВЕСУМ CC BY-NC-SA 4.0 (non-commercial); UD Ukrainian-IU and BRUK CC BY-NC-SA 4.0 (non-commercial); UD ParlaMint CC BY-SA 4.0; Tatoeba CC BY 2.0 FR; Leipzig CC BY 4.0; MFA CC BY 4.0; ipa-uk MIT; stress dictionaries undeclared; UberText 2 frequencies and fiction sentences under its research/fair-use terms (fiction is third-party copyrighted text)
+
+## NeoAnki Dutch–English Dictionary (`neoanki.dictionary.nl-en`)
+
+**Sources:** Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Dutch editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018 and SUBTLEX-NL (Keuleers, Brysbaert and New), NewsCrawl 2014 and GlobalVoices, OSCAR web text and Twitter; Universal Dependencies Dutch-Alpino (Gosse Bouma, Gertjan van Noord and contributors; University of Groningen)
+
+**License terms:** English and Dutch Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0 (SUBTLEX-NL is freely available data); UD Dutch-Alpino CC BY-SA 4.0
+
+## NeoAnki Polish–Ukrainian Dictionary (`neoanki.dictionary.pl-uk`)
+
+**Sources:** Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English, Polish (Wikisłownik) and German editions; Tatoeba contributors; WikiMatrix by Holger Schwenk et al. (Facebook AI), from Wikipedia; Wikimedia Content Translation parallel text; ELRC-5179 acts_Ukrainian legal-text corpus (European Language Resource Coordination); all three via OPUS (Jörg Tiedemann); wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, OSCAR web text, Twitter and Reddit; Universal Dependencies Polish-PUD and Polish-MPDT
+
+**License terms:** English, Polish and German Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); WikiMatrix CC BY-SA 4.0; Wikimedia CC BY-SA 4.0; ELRC-5179 CC BY 4.0; wordfreq data CC BY-SA 4.0; UD Polish-PUD and Polish-MPDT CC BY-SA 4.0
+
+## NeoAnki Chinese–English Dictionary (`neoanki.dictionary.zh-en`)
+
+**Sources:** CC-CEDICT contributors, published by MDBG, based on CEDICT by Paul Andrew Denisowski; Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Unihan Database, Unicode, Inc.; Tatoeba contributors; Wikimedia Content Translation parallel text; WikiMatrix by Holger Schwenk et al. (Facebook AI), from Wikipedia; both via OPUS (Jörg Tiedemann); wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018 and SUBTLEX-CH (Qing Cai and Marc Brysbaert), NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and the Jieba word list
+
+**License terms:** CC-CEDICT CC BY-SA 4.0; English Wiktionary CC BY-SA 4.0 and GFDL; Unihan Unicode License v3; Tatoeba CC BY 2.0 FR (CC0 where marked); Wikimedia CC BY-SA 4.0; WikiMatrix CC BY-SA 4.0; wordfreq data CC BY-SA 4.0 (SUBTLEX is freely available data)

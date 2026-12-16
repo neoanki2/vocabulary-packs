@@ -1,0 +1,29 @@
+{
+  "capabilities" : [
+    "corpus",
+    "frequency",
+    "lexicon",
+    "morphology",
+    "pronunciation"
+  ],
+  "databaseSHA256" : "94fc2adcaeceae22e8a2d4b06519bed3d90f9e377e731055df3ae71b52bbd9fa",
+  "entryCount" : 39367,
+  "format" : "neoanki-vocabulary-pack-metadata",
+  "formatVersion" : 1,
+  "hostLanguage" : "uk",
+  "id" : "neoanki.dictionary.pl-uk",
+  "languages" : [
+    "pl"
+  ],
+  "packFormatVersion" : 2,
+  "provenance" : {
+    "attribution" : "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English, Polish (Wikisłownik) and German editions; Tatoeba contributors; WikiMatrix by Holger Schwenk et al. (Facebook AI), from Wikipedia; Wikimedia Content Translation parallel text; ELRC-5179 acts_Ukrainian legal-text corpus (European Language Resource Coordination); all three via OPUS (Jörg Tiedemann); wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, OSCAR web text, Twitter and Reddit; Universal Dependencies Polish-PUD and Polish-MPDT",
+    "license" : "English, Polish and German Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); WikiMatrix CC BY-SA 4.0; Wikimedia CC BY-SA 4.0; ELRC-5179 CC BY 4.0; wordfreq data CC BY-SA 4.0; UD Polish-PUD and Polish-MPDT CC BY-SA 4.0",
+    "sourceID" : "neoanki-polish-ukrainian",
+    "sourceName" : "Polish, English and German Wiktionary (Kaikki.org), Tatoeba, WikiMatrix, Wikimedia and ELRC-5179 (OPUS), wordfreq and UD Polish",
+    "sourceURL" : "https://pl.wiktionary.org/wiki/"
+  },
+  "summary" : "Ukrainian meanings from the Polish Wiktionary's Ukrainian translations and its Ukrainian entries read in reverse, with English Wiktionary and German Wiktionary translation tables as a pivot where the senses align; parts of speech, genders and aspects; IPA from English and Polish Wiktionary; inflected and variant forms; Tatoeba sentences with their Ukrainian translations; WikiMatrix, Wikimedia translation and ELRC sentence pairs, kept only when a dictionary check confirms the alignment; wordfreq word frequencies split between homographs by UD Polish-PUD and Polish-MPDT.",
+  "targetLanguage" : "pl",
+  "title" : "NeoAnki Polish–Ukrainian Dictionary"
+}

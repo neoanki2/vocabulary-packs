@@ -1,0 +1,29 @@
+{
+  "capabilities" : [
+    "corpus",
+    "frequency",
+    "lexicon",
+    "morphology",
+    "pronunciation"
+  ],
+  "databaseSHA256" : "32e673c72370f0ba87aa65cae83169881ea7b5147ad6113d4a9f13fc33fa67bb",
+  "entryCount" : 82875,
+  "format" : "neoanki-vocabulary-pack-metadata",
+  "formatVersion" : 1,
+  "hostLanguage" : "en",
+  "id" : "neoanki.dictionary.nl-en",
+  "languages" : [
+    "nl"
+  ],
+  "packFormatVersion" : 2,
+  "provenance" : {
+    "attribution" : "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Dutch editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018 and SUBTLEX-NL (Keuleers, Brysbaert and New), NewsCrawl 2014 and GlobalVoices, OSCAR web text and Twitter; Universal Dependencies Dutch-Alpino (Gosse Bouma, Gertjan van Noord and contributors; University of Groningen)",
+    "license" : "English and Dutch Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0 (SUBTLEX-NL is freely available data); UD Dutch-Alpino CC BY-SA 4.0",
+    "sourceID" : "neoanki-dutch",
+    "sourceName" : "English and Dutch Wiktionary (Kaikki.org), Tatoeba, Europarl, wordfreq and UD Dutch-Alpino",
+    "sourceURL" : "https://kaikki.org/dictionary/Dutch/"
+  },
+  "summary" : "English meanings, parts of speech and noun genders from English Wiktionary; IPA from English and Dutch Wiktionary; inflected and variant forms; Wiktionary usage examples and quotations with English translations; Tatoeba sentences with every English translation, linked to the sense their English names; Europarl sentence pairs for entries with few other examples; wordfreq word frequencies split between homographs by UD Dutch-Alpino.",
+  "targetLanguage" : "nl",
+  "title" : "NeoAnki Dutch–English Dictionary"
+}

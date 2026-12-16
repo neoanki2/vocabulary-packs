@@ -28,8 +28,11 @@ the same way as a pack imported from a file.
 | NeoAnki French–English Dictionary | `neoanki.dictionary.fr-en` | French → English | 102,844 | 2026.12.16 | 50 MB (66 MB installed) | 35 MB |
 | NeoAnki Italian–English Dictionary | `neoanki.dictionary.it-en` | Italian → English | 168,554 | 2026.12.16 | 82 MB (118 MB installed) | 56 MB |
 | NeoAnki Japanese–English Dictionary | `neoanki.dictionary.ja-en` | Japanese → English | 220,668 | 2026.12.14 | 56 MB (80 MB installed) | 39 MB |
+| NeoAnki Dutch–English Dictionary | `neoanki.dictionary.nl-en` | Dutch → English | 82,875 | 2026.12.16 | 39 MB (49 MB installed) | 27 MB |
+| NeoAnki Polish–Ukrainian Dictionary | `neoanki.dictionary.pl-uk` | Polish → Ukrainian | 39,367 | 2026.12.16 | 35 MB (53 MB installed) | 25 MB |
 | NeoAnki Portuguese–English Dictionary | `neoanki.dictionary.pt-en` | Portuguese → English | 85,162 | 2026.12.16 | 54 MB (72 MB installed) | 40 MB |
 | NeoAnki Ukrainian Dictionary | `neoanki.dictionary.uk-uk` | Ukrainian → Ukrainian | 197,916 | 2026.12.14 | 246 MB (350 MB installed) | 174 MB |
+| NeoAnki Chinese–English Dictionary | `neoanki.dictionary.zh-en` | Chinese → English | 189,133 | 2026.12.16 | 141 MB (183 MB installed) | 99 MB |
 
 Each pack version is a GitHub Release tagged `<id>-<version>`. Its assets are:
 
@@ -72,8 +75,8 @@ Scripts/neoanki-vocab export --pack Pack.neovocab --output ja-en.jsonl --metadat
 command-line option overrides its metadata field. `swift run neoanki-vocab help` lists every
 command. The pack format and the JSONL schema are documented in NeoAnki2's
 [`docs/OFFLINE_VOCABULARY.md`](https://github.com/neoanki2/neoanki2/blob/main/docs/OFFLINE_VOCABULARY.md).
-The source recipes for these packs are in
-[`Tools/VocabularySources`](https://github.com/neoanki2/neoanki2/tree/main/Tools/VocabularySources).
+The source pipelines that build these packs are maintained separately and not published; each
+pack's manifest and `NOTICE.md` list its sources and terms.
 
 ## Publish a pack
 
