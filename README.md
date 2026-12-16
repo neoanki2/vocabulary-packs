@@ -88,9 +88,14 @@ Scripts/stage-pack.sh PATH/TO/Pack.neovocab           # export, prove the round 
 python3 -I Scripts/catalog.py ID VERSION              # update catalog.json and packs/ from staged/
 gh release create ID-VERSION staged/ID.* --title "TITLE VERSION" --notes "..."
 git add catalog.json packs && git commit -m "Publish ID VERSION" && git push
+python3 -I Scripts/prune-releases.py                  # delete the releases the catalog no longer uses
 ```
 
 Upload the release before you push the catalog, because the app follows `catalog.json` on
-`main` as soon as it changes. Keep the pack ID when you rebuild a pack, so the app offers the
+`main` as soon as it changes. After the push, delete the pack's previous release, so only the
+releases the catalog lists stay published. The app reads the catalog fresh each time and syncs
+installed packs through iCloud, so nothing downloads an old release. `prune-releases.py` keeps
+every release that `catalog.json` on `main` or the local copy uses (`--dry-run` lists what it
+would delete). Keep the pack ID when you rebuild a pack, so the app offers the
 new version as an update to the installed one. If the app's pack code changed, move the
 submodule to that app revision first: `git -C neoanki2 checkout REVISION && git add neoanki2`.
