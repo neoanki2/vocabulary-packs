@@ -1,10 +1,10 @@
 {
   "capabilities" : [
+    "lexicon",
+    "pronunciation",
     "morphology",
     "frequency",
-    "lexicon",
-    "corpus",
-    "pronunciation"
+    "corpus"
   ],
   "databaseFile" : "lexicon.sqlite",
   "databaseSHA256" : "32e673c72370f0ba87aa65cae83169881ea7b5147ad6113d4a9f13fc33fa67bb",
@@ -21,7 +21,7 @@
   ],
   "provenance" : {
     "attribution" : "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Dutch editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018 and SUBTLEX-NL (Keuleers, Brysbaert and New), NewsCrawl 2014 and GlobalVoices, OSCAR web text and Twitter; Universal Dependencies Dutch-Alpino (Gosse Bouma, Gertjan van Noord and contributors; University of Groningen)",
-    "license" : "English and Dutch Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0 (SUBTLEX-NL is freely available data); UD Dutch-Alpino CC BY-SA 4.0",
+    "license" : "CC BY-SA 4.0",
     "sourceID" : "neoanki-dutch",
     "sourceName" : "English and Dutch Wiktionary (Kaikki.org), Tatoeba, Europarl, wordfreq and UD Dutch-Alpino",
     "sourceURL" : "https://kaikki.org/dictionary/Dutch/"

@@ -1,10 +1,10 @@
 {
   "capabilities" : [
+    "pronunciation",
+    "morphology",
     "corpus",
     "frequency",
-    "lexicon",
-    "morphology",
-    "pronunciation"
+    "lexicon"
   ],
   "databaseFile" : "lexicon.sqlite",
   "databaseSHA256" : "dfe579ca0a98402d0ab544b2ac00fe89689fcab47a37d8e5b6c332041f10ed5f",
@@ -21,7 +21,7 @@
   ],
   "provenance" : {
     "attribution" : "Open English WordNet Community, derived from Princeton WordNet; Wiktionary contributors via Kaikki.org (wiktextract); SemCor 3.0, Princeton University, WordNet 3.0 mapping by Rada Mihalcea; Princeton WordNet Gloss Corpus; Tatoeba contributors; Wikipedia contributors, sentences from the Leipzig Corpora Collection (eng_wikipedia_2016_1M); Carnegie Mellon University Pronouncing Dictionary; Britfone by Jose Llarena; usage counts from the OANC word list by Lingevo and Princeton WordNet 3.1 SemCor; wordfreq by Robyn Speer, with SUBTLEX-US and SUBTLEX-UK by Marc Brysbaert et al., OpenSubtitles 2018, Google Books Ngrams, Wikipedia, the Leeds Internet Corpus, ParaCrawl, Reddit and Twitter",
-    "license" : "Open English WordNet CC BY 4.0; English Wiktionary CC BY-SA 4.0 and GFDL; SemCor 3.0, Princeton WordNet Gloss Corpus and WordNet 3.1 SemCor counts (WordNet license); Tatoeba CC BY 2.0 FR (CC0 where marked); Wikipedia sentences CC BY-SA (Leipzig Corpora Collection); CMUdict BSD-style license; Britfone MIT; OANC word list by Lingevo (unrestricted use); wordfreq data CC BY-SA 4.0 (SUBTLEX is freely available data)",
+    "license" : "CC BY-SA 4.0",
     "sourceID" : "neoanki-english",
     "sourceName" : "Open English WordNet, English Wiktionary (Kaikki.org), SemCor, Princeton WordNet Gloss Corpus, Tatoeba, Wikipedia (Leipzig Corpora Collection), CMUdict, Britfone, OANC and wordfreq",
     "sourceURL" : "https://en-word.net/downloads"

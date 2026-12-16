@@ -1,10 +1,10 @@
 {
   "capabilities" : [
+    "corpus",
+    "pronunciation",
     "frequency",
     "lexicon",
-    "corpus",
-    "morphology",
-    "pronunciation"
+    "morphology"
   ],
   "databaseFile" : "lexicon.sqlite",
   "databaseSHA256" : "1fdffccd81145e4f445a4fe42cd5792f279cc8771ec7cc7d873b6d173fffb180",
@@ -21,7 +21,7 @@
   ],
   "provenance" : {
     "attribution" : "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Italian (Wikizionario) editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Italian-ParlaMint (Chiara Alzetta, Marta Sartor, Simonetta Montemagni, Giulia Venturi), Italian-MarkIT (Teresa Paccosi, Alessio Palmero Aprosio, Sara Tonelli) and Italian-TWITTIRO (Alessandra T. Cignarella, Cristina Bosco, Manuela Sanguinetti)",
-    "license" : "English and Italian Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Italian-ParlaMint and Italian-TWITTIRO CC BY-SA 4.0; UD Italian-MarkIT CC BY 4.0",
+    "license" : "CC BY-SA 4.0",
     "sourceID" : "neoanki-italian",
     "sourceName" : "English and Italian Wiktionary (Kaikki.org), Tatoeba, Europarl, wordfreq and UD Italian treebanks",
     "sourceURL" : "https://kaikki.org/dictionary/Italian/"

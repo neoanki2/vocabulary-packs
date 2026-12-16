@@ -1,0 +1,29 @@
+{
+  "capabilities" : [
+    "corpus",
+    "frequency",
+    "lexicon",
+    "morphology",
+    "pronunciation"
+  ],
+  "databaseSHA256" : "87a913df7c768836aa1479c84ca870ca0b4a8098a4f98eef808f97d84aa3663d",
+  "entryCount" : 98570,
+  "format" : "neoanki-vocabulary-pack-metadata",
+  "formatVersion" : 1,
+  "hostLanguage" : "uk",
+  "id" : "neoanki.dictionary.en-uk",
+  "languages" : [
+    "en"
+  ],
+  "packFormatVersion" : 2,
+  "provenance" : {
+    "attribution" : "M. I. Balla, Англо-український словник (English–Ukrainian Dictionary), StarDict edition from the ukr-dictionaries-list-opensource collection (bakustarver); Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Open English WordNet Community, derived from Princeton WordNet; Tatoeba contributors; Wikimedia Content Translation parallel text, WikiMatrix by Holger Schwenk et al. (Facebook AI), from Wikipedia, and the ELRC-5179 acts_Ukrainian legal-text corpus (European Language Resource Coordination), all three via OPUS (Jörg Tiedemann); Wikipedia contributors, sentences from the Leipzig Corpora Collection (eng_wikipedia_2016_1M); Carnegie Mellon University Pronouncing Dictionary; Britfone by Jose Llarena; usage counts from the OANC word list by Lingevo and Princeton WordNet 3.1 SemCor; wordfreq by Robyn Speer, with SUBTLEX-US and SUBTLEX-UK by Marc Brysbaert et al., OpenSubtitles 2018, Google Books Ngrams, Wikipedia, the Leeds Internet Corpus, ParaCrawl, Reddit and Twitter",
+    "license" : "CC BY-SA 4.0",
+    "sourceID" : "neoanki-english-ukrainian",
+    "sourceName" : "Balla's English–Ukrainian Dictionary (StarDict), English Wiktionary (Kaikki.org), the NeoAnki English Dictionary, Tatoeba, and Wikimedia, WikiMatrix and ELRC-5179 (OPUS)",
+    "sourceURL" : "https://github.com/bakustarver/ukr-dictionaries-list-opensource"
+  },
+  "summary" : "Ukrainian meanings from M. I. Balla's English–Ukrainian dictionary, with its usage and subject labels and its phrases with their translations, and from English Wiktionary translation tables (with stress marks) and its Ukrainian entries read in reverse; meanings of phrasal verbs, compounds and idioms; IPA by accent, enPR, CMUdict and Britfone pronunciations, inflections, and OANC and wordfreq word frequencies from the NeoAnki English Dictionary; English Wiktionary examples; Tatoeba sentences with their Ukrainian translations; Wikimedia translation, ELRC and WikiMatrix sentence pairs, kept only when a dictionary check confirms the alignment.",
+  "targetLanguage" : "en",
+  "title" : "NeoAnki English–Ukrainian Dictionary"
+}

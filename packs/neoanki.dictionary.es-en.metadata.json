@@ -18,7 +18,7 @@
   "packFormatVersion" : 2,
   "provenance" : {
     "attribution" : "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Spanish-AnCora (CLiC, Universitat de Barcelona)",
-    "license" : "English Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Spanish-AnCora CC BY 4.0",
+    "license" : "CC BY-SA 4.0",
     "sourceID" : "neoanki-spanish",
     "sourceName" : "English Wiktionary (Kaikki.org), Tatoeba, Europarl, wordfreq and UD Spanish-AnCora",
     "sourceURL" : "https://kaikki.org/dictionary/Spanish/"

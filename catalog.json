@@ -19,23 +19,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.16",
+      "version": "2026.12.16.1",
       "entryCount": 155975,
-      "license": "English and German Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD German-GSD CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
       "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and German editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies German-GSD (Google; Slav Petrov, Wolfgang Seeker, Ryan McDonald, Joakim Nivre, Daniel Zeman and contributors)",
       "sourceURL": "https://kaikki.org/dictionary/German/",
       "databaseSHA256": "31852b8c1b5bfa881248c6cfc8b3c4aab137ef236173f0d6ee8a84b7d8fa37dd",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16/neoanki.dictionary.de-en.manifest.json",
-          "size": 1992,
-          "sha256": "347f359aeda6781f22f3f34d2659a0f3878c8b2b8bd0d7329950d2940089d81d",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16.1/neoanki.dictionary.de-en.manifest.json",
+          "size": 1761,
+          "sha256": "d89d908e9efd6ca6424746ed4745b6275f64f28aaef85c11cf4aa349b63d0850",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16/neoanki.dictionary.de-en.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16.1/neoanki.dictionary.de-en.lexicon.sqlite.gz",
           "size": 132546560,
           "sha256": "31852b8c1b5bfa881248c6cfc8b3c4aab137ef236173f0d6ee8a84b7d8fa37dd",
           "compression": "gzip",
@@ -44,15 +44,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16/neoanki.dictionary.de-en.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16.1/neoanki.dictionary.de-en.jsonl.gz",
         "size": 888132790,
         "sha256": "94c5ff14bea1ca6837f87efdb709f2cbd213b909ebd0209f3c5f0cab81007008",
         "compression": "gzip",
         "compressedSize": 68133767,
         "compressedSHA256": "ff3406474061541458015dc8fc0635d66847555211addfd81077e05fbb5be516",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16/neoanki.dictionary.de-en.metadata.json",
-        "metadataSize": 1967,
-        "metadataSHA256": "eb5eeb234cdd8b9e85ae7eee424f3c765f3e2c11c989846e59670e936dc77db3"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16.1/neoanki.dictionary.de-en.metadata.json",
+        "metadataSize": 1736,
+        "metadataSHA256": "0bc180e7f210f73e8971c8fcd7c365b478723f07823399b5f69e8a6171ac1918"
       }
     },
     {
@@ -72,23 +72,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.14",
+      "version": "2026.12.16",
       "entryCount": 763075,
-      "license": "Open English WordNet CC BY 4.0; English Wiktionary CC BY-SA 4.0 and GFDL; SemCor 3.0, Princeton WordNet Gloss Corpus and WordNet 3.1 SemCor counts (WordNet license); Tatoeba CC BY 2.0 FR (CC0 where marked); Wikipedia sentences CC BY-SA (Leipzig Corpora Collection); CMUdict BSD-style license; Britfone MIT; OANC word list by Lingevo (unrestricted use); wordfreq data CC BY-SA 4.0 (SUBTLEX is freely available data)",
+      "license": "CC BY-SA 4.0",
       "attribution": "Open English WordNet Community, derived from Princeton WordNet; Wiktionary contributors via Kaikki.org (wiktextract); SemCor 3.0, Princeton University, WordNet 3.0 mapping by Rada Mihalcea; Princeton WordNet Gloss Corpus; Tatoeba contributors; Wikipedia contributors, sentences from the Leipzig Corpora Collection (eng_wikipedia_2016_1M); Carnegie Mellon University Pronouncing Dictionary; Britfone by Jose Llarena; usage counts from the OANC word list by Lingevo and Princeton WordNet 3.1 SemCor; wordfreq by Robyn Speer, with SUBTLEX-US and SUBTLEX-UK by Marc Brysbaert et al., OpenSubtitles 2018, Google Books Ngrams, Wikipedia, the Leeds Internet Corpus, ParaCrawl, Reddit and Twitter",
       "sourceURL": "https://en-word.net/downloads",
       "databaseSHA256": "dfe579ca0a98402d0ab544b2ac00fe89689fcab47a37d8e5b6c332041f10ed5f",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.14/neoanki.dictionary.en-en.manifest.json",
-          "size": 2320,
-          "sha256": "bdecf982fc4e63b05258ab7228946008f718a3896c7b7a181c63998165979411",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.16/neoanki.dictionary.en-en.manifest.json",
+          "size": 1918,
+          "sha256": "e895b76af4488e88242207dc16d2678df489fec0ba16d4a5c8ddf690b21d8912",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.14/neoanki.dictionary.en-en.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.16/neoanki.dictionary.en-en.lexicon.sqlite.gz",
           "size": 405209088,
           "sha256": "dfe579ca0a98402d0ab544b2ac00fe89689fcab47a37d8e5b6c332041f10ed5f",
           "compression": "gzip",
@@ -97,15 +97,68 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.14/neoanki.dictionary.en-en.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.16/neoanki.dictionary.en-en.jsonl.gz",
         "size": 1181485854,
         "sha256": "451405211179ff01d2710d08bec2ada1435abb17af1bd5a5cd7424ee4d36cfbc",
         "compression": "gzip",
         "compressedSize": 211627882,
         "compressedSHA256": "c96edb60cc1d8cf928dc1a80fbb5a18f6863327ed7062a1f31ad752172a77e9a",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.14/neoanki.dictionary.en-en.metadata.json",
-        "metadataSize": 2295,
-        "metadataSHA256": "29c875084f2f91c0030cd6c9585b7778bb7d8d5770c4376f5c5ff4590abde4db"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-en-2026.12.16/neoanki.dictionary.en-en.metadata.json",
+        "metadataSize": 1893,
+        "metadataSHA256": "ca19b6f3f031f64d6238afb7d93bf9a14b22b2c96dc035a842084a60f669aac1"
+      }
+    },
+    {
+      "id": "neoanki.dictionary.en-uk",
+      "title": "NeoAnki English–Ukrainian Dictionary",
+      "summary": "Ukrainian meanings from M. I. Balla's English–Ukrainian dictionary, with its usage and subject labels and its phrases with their translations, and from English Wiktionary translation tables (with stress marks) and its Ukrainian entries read in reverse; meanings of phrasal verbs, compounds and idioms; IPA by accent, enPR, CMUdict and Britfone pronunciations, inflections, and OANC and wordfreq word frequencies from the NeoAnki English Dictionary; English Wiktionary examples; Tatoeba sentences with their Ukrainian translations; Wikimedia translation, ELRC and WikiMatrix sentence pairs, kept only when a dictionary check confirms the alignment.",
+      "targetLanguage": "en",
+      "hostLanguage": "uk",
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "corpus",
+        "frequency",
+        "lexicon",
+        "morphology",
+        "pronunciation"
+      ],
+      "packFormatVersion": 2,
+      "version": "2026.12.16",
+      "entryCount": 98570,
+      "license": "CC BY-SA 4.0",
+      "attribution": "M. I. Balla, Англо-український словник (English–Ukrainian Dictionary), StarDict edition from the ukr-dictionaries-list-opensource collection (bakustarver); Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Open English WordNet Community, derived from Princeton WordNet; Tatoeba contributors; Wikimedia Content Translation parallel text, WikiMatrix by Holger Schwenk et al. (Facebook AI), from Wikipedia, and the ELRC-5179 acts_Ukrainian legal-text corpus (European Language Resource Coordination), all three via OPUS (Jörg Tiedemann); Wikipedia contributors, sentences from the Leipzig Corpora Collection (eng_wikipedia_2016_1M); Carnegie Mellon University Pronouncing Dictionary; Britfone by Jose Llarena; usage counts from the OANC word list by Lingevo and Princeton WordNet 3.1 SemCor; wordfreq by Robyn Speer, with SUBTLEX-US and SUBTLEX-UK by Marc Brysbaert et al., OpenSubtitles 2018, Google Books Ngrams, Wikipedia, the Leeds Internet Corpus, ParaCrawl, Reddit and Twitter",
+      "sourceURL": "https://github.com/bakustarver/ukr-dictionaries-list-opensource",
+      "databaseSHA256": "87a913df7c768836aa1479c84ca870ca0b4a8098a4f98eef808f97d84aa3663d",
+      "files": [
+        {
+          "path": "manifest.json",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-uk-2026.12.16/neoanki.dictionary.en-uk.manifest.json",
+          "size": 2618,
+          "sha256": "f181e60b60b9d91b313768f23cefcb9d3983d127bf7e18938ef8277d8082b5e5",
+          "compression": "none"
+        },
+        {
+          "path": "lexicon.sqlite",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-uk-2026.12.16/neoanki.dictionary.en-uk.lexicon.sqlite.gz",
+          "size": 64446464,
+          "sha256": "87a913df7c768836aa1479c84ca870ca0b4a8098a4f98eef808f97d84aa3663d",
+          "compression": "gzip",
+          "compressedSize": 51285147,
+          "compressedSHA256": "68bc2e0044e64eab01acbd77dad8941e4e25f1a697ff703f6ad4e524f7df1e72"
+        }
+      ],
+      "text": {
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-uk-2026.12.16/neoanki.dictionary.en-uk.jsonl.gz",
+        "size": 413908900,
+        "sha256": "9b4a64ad4e8164d595389bbad7f2e4747a98b6f8e0679f625f5e2f6bb211021f",
+        "compression": "gzip",
+        "compressedSize": 40456837,
+        "compressedSHA256": "2c6d8427f51326eda327207aca9a2e63cbf5e5bb056b150eef287b7399adc835",
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.en-uk-2026.12.16/neoanki.dictionary.en-uk.metadata.json",
+        "metadataSize": 2593,
+        "metadataSHA256": "395264ca2289b00a9029c897a1210a94a7046eb36c4454e1820bd1331201fca8"
       }
     },
     {
@@ -125,23 +178,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.16",
+      "version": "2026.12.16.1",
       "entryCount": 128527,
-      "license": "English Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Spanish-AnCora CC BY 4.0",
+      "license": "CC BY-SA 4.0",
       "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Spanish-AnCora (CLiC, Universitat de Barcelona)",
       "sourceURL": "https://kaikki.org/dictionary/Spanish/",
       "databaseSHA256": "6a54f47588ed57a454572ff81bfe5a9d0096221d75f80e20022bed51fc610295",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16/neoanki.dictionary.es-en.manifest.json",
-          "size": 1856,
-          "sha256": "d865825684e67789d9ca32ba06b7a46795bbc26a5a1b04760810cb8b2da9b0c0",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16.1/neoanki.dictionary.es-en.manifest.json",
+          "size": 1635,
+          "sha256": "e5be8cf6146e178caf455959bcc66d93c4882f4bac059ee11e1abc0d00c3c23b",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16/neoanki.dictionary.es-en.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16.1/neoanki.dictionary.es-en.lexicon.sqlite.gz",
           "size": 111030272,
           "sha256": "6a54f47588ed57a454572ff81bfe5a9d0096221d75f80e20022bed51fc610295",
           "compression": "gzip",
@@ -150,15 +203,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16/neoanki.dictionary.es-en.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16.1/neoanki.dictionary.es-en.jsonl.gz",
         "size": 703161519,
         "sha256": "645605373cf66330926d081854f8713df66adf7273becae280fce41fd49231b7",
         "compression": "gzip",
         "compressedSize": 53812636,
         "compressedSHA256": "9d1c3e4d73474e73c295e1030288f430f98b8652af7923e7152d7c2d316c291a",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16/neoanki.dictionary.es-en.metadata.json",
-        "metadataSize": 1831,
-        "metadataSHA256": "92d5fa1c0aed3091925d8fb067242374d012329fdcef8eefa2cf6286a320d057"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.es-en-2026.12.16.1/neoanki.dictionary.es-en.metadata.json",
+        "metadataSize": 1610,
+        "metadataSHA256": "cc682d59e792448758a55bdcfece7f10e7d446e35db3fd10c36f4d956d81a4c0"
       }
     },
     {
@@ -178,23 +231,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.16",
+      "version": "2026.12.16.1",
       "entryCount": 102844,
-      "license": "English Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD French-GSD CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
       "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies French-GSD (Google; Marie-Catherine de Marneffe, Bruno Guillaume, Ryan McDonald, Joakim Nivre and contributors)",
       "sourceURL": "https://kaikki.org/dictionary/French/",
       "databaseSHA256": "aeb945b746f9514459beb0d4fd612ff848e6689aec9dde9ac2c84a97f696266e",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16/neoanki.dictionary.fr-en.manifest.json",
-          "size": 1908,
-          "sha256": "76884b56ea7489d9d4d762b4132c320a92f5d99bb967e597bb829635d20500d6",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16.1/neoanki.dictionary.fr-en.manifest.json",
+          "size": 1688,
+          "sha256": "8ecd35af1dd54d877f26400aee37850dcb300300a60cefbb56623a55d636a625",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16/neoanki.dictionary.fr-en.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16.1/neoanki.dictionary.fr-en.lexicon.sqlite.gz",
           "size": 65814528,
           "sha256": "aeb945b746f9514459beb0d4fd612ff848e6689aec9dde9ac2c84a97f696266e",
           "compression": "gzip",
@@ -203,15 +256,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16/neoanki.dictionary.fr-en.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16.1/neoanki.dictionary.fr-en.jsonl.gz",
         "size": 384459014,
         "sha256": "5d59aef649e2e142663b8aedf40fef02162d997c9f84106d2d4dc259157382d2",
         "compression": "gzip",
         "compressedSize": 34943828,
         "compressedSHA256": "975f9d5e9f8e83eb6eff8ae0ac3165b3c94522dedfe857e3d00a2f90d6affc8e",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16/neoanki.dictionary.fr-en.metadata.json",
-        "metadataSize": 1883,
-        "metadataSHA256": "170911b933fb1d39bbc37faae5711e91f77ee3a9aec51641984426393b1ca0b9"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16.1/neoanki.dictionary.fr-en.metadata.json",
+        "metadataSize": 1663,
+        "metadataSHA256": "b8707cf354b7be085db3e4e8256f67e01c43870ab3cec0e13bb4666e5d5e6605"
       }
     },
     {
@@ -231,23 +284,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.16",
+      "version": "2026.12.16.1",
       "entryCount": 168554,
-      "license": "English and Italian Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Italian-ParlaMint and Italian-TWITTIRO CC BY-SA 4.0; UD Italian-MarkIT CC BY 4.0",
+      "license": "CC BY-SA 4.0",
       "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Italian (Wikizionario) editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Italian-ParlaMint (Chiara Alzetta, Marta Sartor, Simonetta Montemagni, Giulia Venturi), Italian-MarkIT (Teresa Paccosi, Alessio Palmero Aprosio, Sara Tonelli) and Italian-TWITTIRO (Alessandra T. Cignarella, Cristina Bosco, Manuela Sanguinetti)",
       "sourceURL": "https://kaikki.org/dictionary/Italian/",
       "databaseSHA256": "1fdffccd81145e4f445a4fe42cd5792f279cc8771ec7cc7d873b6d173fffb180",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16/neoanki.dictionary.it-en.manifest.json",
-          "size": 2240,
-          "sha256": "9d3dd87018b4f0ce09e1bd971b919109cb539786cf3467841fc5ac1e86ac81d9",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16.1/neoanki.dictionary.it-en.manifest.json",
+          "size": 1951,
+          "sha256": "b040036acc39903c8e0396cd82a79490c81e62349156a4c3f8468128cd8188eb",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16/neoanki.dictionary.it-en.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16.1/neoanki.dictionary.it-en.lexicon.sqlite.gz",
           "size": 117817344,
           "sha256": "1fdffccd81145e4f445a4fe42cd5792f279cc8771ec7cc7d873b6d173fffb180",
           "compression": "gzip",
@@ -256,15 +309,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16/neoanki.dictionary.it-en.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16.1/neoanki.dictionary.it-en.jsonl.gz",
         "size": 673396559,
         "sha256": "4b21b814a9d535f75071c5f5d906021f892261ea7a87116fa740e215578ea407",
         "compression": "gzip",
         "compressedSize": 55667260,
         "compressedSHA256": "2ac742c30c255ce1637d7a09e8cb684e3b8ceda49702a28654ef425438b34bee",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16/neoanki.dictionary.it-en.metadata.json",
-        "metadataSize": 2215,
-        "metadataSHA256": "041927323e15ddf21f7d615d46c05e16b56711ea2b022cdea0604a89e72bd86a"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16.1/neoanki.dictionary.it-en.metadata.json",
+        "metadataSize": 1926,
+        "metadataSHA256": "ffb1adeea6e8417e558d8a7265ad67543d22a17c825fbdd755a476fb3bfc286e"
       }
     },
     {
@@ -284,23 +337,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.14",
+      "version": "2026.12.16",
       "entryCount": 220668,
-      "license": "JMdict CC BY-SA 4.0; Kanjium CC BY-SA 4.0; UniDic BSD 3-Clause (or LGPL/GPL); Tatoeba CC BY 2.0 FR (CC0 where marked); English Wiktionary CC BY-SA 4.0 and GFDL; KFTT CC BY-SA 3.0; BCCWJ frequency lists CC BY-NC-ND 3.0, free for research and educational use (non-commercial)",
+      "license": "CC BY-SA 4.0",
       "attribution": "Electronic Dictionary Research and Development Group (EDRDG); pitch accents from Kanjium (mifunetoshiro) and UniDic (NINJAL); Tatoeba contributors and the Tanaka Corpus index; Wiktionary contributors via Kaikki.org (wiktextract); KFTT (Graham Neubig) from the NICT Japanese-English Bilingual Corpus of Wikipedia's Kyoto Articles; word frequencies from the BCCWJ short- and long-unit frequency lists, National Institute for Japanese Language and Linguistics (NINJAL)",
       "sourceURL": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
       "databaseSHA256": "63c72f5597faed1f9f82d855468293e94932b8a7cd96f24da60ecb2f940cd075",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.14/neoanki.dictionary.ja-en.manifest.json",
-          "size": 1826,
-          "sha256": "45f9c6975ab68c5a7e4293655c8a2aeac8145c9a40cee095640c9934ce6768c8",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.16/neoanki.dictionary.ja-en.manifest.json",
+          "size": 1565,
+          "sha256": "00b70f8d919def9bb5dd8b89e074805fa78a38bd6fccde18598c32e838c57fc8",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.14/neoanki.dictionary.ja-en.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.16/neoanki.dictionary.ja-en.lexicon.sqlite.gz",
           "size": 80334848,
           "sha256": "63c72f5597faed1f9f82d855468293e94932b8a7cd96f24da60ecb2f940cd075",
           "compression": "gzip",
@@ -309,15 +362,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.14/neoanki.dictionary.ja-en.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.16/neoanki.dictionary.ja-en.jsonl.gz",
         "size": 533381922,
         "sha256": "d03fcb5e37fe932e31336f11029cb6d2e814a67512f04b1a2020720cdc73d5f0",
         "compression": "gzip",
         "compressedSize": 39428115,
         "compressedSHA256": "72b8b85e07b3505fea196d60587a89561b33f458bed6acf899d5b8016bf050b1",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.14/neoanki.dictionary.ja-en.metadata.json",
-        "metadataSize": 1801,
-        "metadataSHA256": "ac0fa4782f0a247d9fcec2270fe3b0d21b133a59be39f9e910fb522e3f13f3b8"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.16/neoanki.dictionary.ja-en.metadata.json",
+        "metadataSize": 1540,
+        "metadataSHA256": "4dc06a3c9cc9bfc92d960ca016d3505001f40c9f072fe0afdeb79c34b3790950"
       }
     },
     {
@@ -337,23 +390,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.16",
+      "version": "2026.12.16.1",
       "entryCount": 82875,
-      "license": "English and Dutch Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0 (SUBTLEX-NL is freely available data); UD Dutch-Alpino CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
       "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Dutch editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018 and SUBTLEX-NL (Keuleers, Brysbaert and New), NewsCrawl 2014 and GlobalVoices, OSCAR web text and Twitter; Universal Dependencies Dutch-Alpino (Gosse Bouma, Gertjan van Noord and contributors; University of Groningen)",
       "sourceURL": "https://kaikki.org/dictionary/Dutch/",
       "databaseSHA256": "32e673c72370f0ba87aa65cae83169881ea7b5147ad6113d4a9f13fc33fa67bb",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.nl-en-2026.12.16/neoanki.dictionary.nl-en.manifest.json",
-          "size": 2017,
-          "sha256": "0f16a90dce7e8bf8af0b90df41dbf668791b58594b4df8dab8433f77ba837b2e",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.nl-en-2026.12.16.1/neoanki.dictionary.nl-en.manifest.json",
+          "size": 1747,
+          "sha256": "79f444093080cd81662595affbf6b7f595b31d1b069cd50f3231fba39488383d",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.nl-en-2026.12.16/neoanki.dictionary.nl-en.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.nl-en-2026.12.16.1/neoanki.dictionary.nl-en.lexicon.sqlite.gz",
           "size": 49143808,
           "sha256": "32e673c72370f0ba87aa65cae83169881ea7b5147ad6113d4a9f13fc33fa67bb",
           "compression": "gzip",
@@ -362,15 +415,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.nl-en-2026.12.16/neoanki.dictionary.nl-en.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.nl-en-2026.12.16.1/neoanki.dictionary.nl-en.jsonl.gz",
         "size": 292841248,
         "sha256": "adf2f48deeefba8ff448d31a1ebfd0b478baa460f9cff71db87451353c4a2bdb",
         "compression": "gzip",
         "compressedSize": 27379381,
         "compressedSHA256": "082c4967a7ab6e6fd2b21218741a87b28f8b6185fb67e3417ec46baf1561eda7",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.nl-en-2026.12.16/neoanki.dictionary.nl-en.metadata.json",
-        "metadataSize": 1992,
-        "metadataSHA256": "f970d04226d677a6d32424a6e5c43db26edc30cef50bf00465bb81112b7831e8"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.nl-en-2026.12.16.1/neoanki.dictionary.nl-en.metadata.json",
+        "metadataSize": 1722,
+        "metadataSHA256": "74d623fe290c9f57bc2e7cbb1c838bc66f128291ae385fb878a760dad8e3ab63"
       }
     },
     {
@@ -390,23 +443,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.16",
+      "version": "2026.12.16.1",
       "entryCount": 39367,
-      "license": "English, Polish and German Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); WikiMatrix CC BY-SA 4.0; Wikimedia CC BY-SA 4.0; ELRC-5179 CC BY 4.0; wordfreq data CC BY-SA 4.0; UD Polish-PUD and Polish-MPDT CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
       "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English, Polish (Wikisłownik) and German editions; Tatoeba contributors; WikiMatrix by Holger Schwenk et al. (Facebook AI), from Wikipedia; Wikimedia Content Translation parallel text; ELRC-5179 acts_Ukrainian legal-text corpus (European Language Resource Coordination); all three via OPUS (Jörg Tiedemann); wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, OSCAR web text, Twitter and Reddit; Universal Dependencies Polish-PUD and Polish-MPDT",
       "sourceURL": "https://pl.wiktionary.org/wiki/",
       "databaseSHA256": "94fc2adcaeceae22e8a2d4b06519bed3d90f9e377e731055df3ae71b52bbd9fa",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pl-uk-2026.12.16/neoanki.dictionary.pl-uk.manifest.json",
-          "size": 2259,
-          "sha256": "67d73908af8a0279b8b8e800f1a28a774e0e2303f71eff7180bbee48abf90331",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pl-uk-2026.12.16.1/neoanki.dictionary.pl-uk.manifest.json",
+          "size": 2029,
+          "sha256": "93eec27c4499ad9f90bb6cce786dce77b66d4e0046578b7f8561c5e292c4a8ad",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pl-uk-2026.12.16/neoanki.dictionary.pl-uk.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pl-uk-2026.12.16.1/neoanki.dictionary.pl-uk.lexicon.sqlite.gz",
           "size": 53211136,
           "sha256": "94fc2adcaeceae22e8a2d4b06519bed3d90f9e377e731055df3ae71b52bbd9fa",
           "compression": "gzip",
@@ -415,15 +468,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pl-uk-2026.12.16/neoanki.dictionary.pl-uk.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pl-uk-2026.12.16.1/neoanki.dictionary.pl-uk.jsonl.gz",
         "size": 271699858,
         "sha256": "f560341dc8b99fcc1f2b46694e8e1017d419980276830be5350a4b95e8beb894",
         "compression": "gzip",
         "compressedSize": 24924978,
         "compressedSHA256": "4d61ae783cf7952288c81934ecc6095bf52d8c1aabe2a8cb13deabbf6f20fdbe",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pl-uk-2026.12.16/neoanki.dictionary.pl-uk.metadata.json",
-        "metadataSize": 2234,
-        "metadataSHA256": "5b40905846e38cd420af79881a1b2bb67258917cb15343a51345b670d48d4274"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pl-uk-2026.12.16.1/neoanki.dictionary.pl-uk.metadata.json",
+        "metadataSize": 2004,
+        "metadataSHA256": "fa776c47ed098c05d5ed9a57e966ad9eee26b0f28a854592a68461f298de6983"
       }
     },
     {
@@ -443,23 +496,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.16",
+      "version": "2026.12.16.1",
       "entryCount": 85162,
-      "license": "English and Portuguese Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Portuguese-Bosque CC BY-SA 4.0; UD Portuguese-Porttinari CC BY 4.0",
+      "license": "CC BY-SA 4.0",
       "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Portuguese (Wikcionário) editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Portuguese-Bosque (Alexandre Rademaker, Cláudia Freitas, Eckhard Bick, Valeria de Paiva and contributors) and Portuguese-Porttinari (Magali Sanches Duran, Lucelene Lopes, Maria das Graças Volpe Nunes, Thiago Alexandre Salgueiro Pardo)",
       "sourceURL": "https://kaikki.org/dictionary/Portuguese/",
       "databaseSHA256": "cb199c54a215c95f9621a9b7d1a3d2a5d38a6bfe5a02779bce9929cbed511ee7",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16/neoanki.dictionary.pt-en.manifest.json",
-          "size": 2247,
-          "sha256": "943d479fc14b02aff971511bf9eb544b51d108f7fbb668d90426134b65550132",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16.1/neoanki.dictionary.pt-en.manifest.json",
+          "size": 1969,
+          "sha256": "4a70a1bbaae39e0710cacc8c5f4f2a3a3be253ce4a6f305ecc1b0a82cbd334d2",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16/neoanki.dictionary.pt-en.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16.1/neoanki.dictionary.pt-en.lexicon.sqlite.gz",
           "size": 72089600,
           "sha256": "cb199c54a215c95f9621a9b7d1a3d2a5d38a6bfe5a02779bce9929cbed511ee7",
           "compression": "gzip",
@@ -468,15 +521,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16/neoanki.dictionary.pt-en.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16.1/neoanki.dictionary.pt-en.jsonl.gz",
         "size": 486080215,
         "sha256": "25996fcad4ef31d799abec6a2dcac88a5634f54e4b6c588be69b36cb6612e391",
         "compression": "gzip",
         "compressedSize": 39757451,
         "compressedSHA256": "aa10d78c276b625921ccf6deb09954dd6a5c0004595ce66f13810609abea2cf8",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16/neoanki.dictionary.pt-en.metadata.json",
-        "metadataSize": 2222,
-        "metadataSHA256": "bb5b96e7c613e50f8c4cae0365116adfaf4f9cb674f65bc04c7487545dd2a6c1"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16.1/neoanki.dictionary.pt-en.metadata.json",
+        "metadataSize": 1944,
+        "metadataSHA256": "767dcace2422e3a25ea44d9d3e81d70069347f8baf4dcc6da3e9caf8bda1c3a4"
       }
     },
     {
@@ -496,22 +549,22 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.14",
+      "version": "2026.12.16",
       "entryCount": 197916,
-      "license": "Personal local use only. Mixed terms: СУМ-11 and StarDict dictionaries undeclared; Wiktionary, Wikiquote, Wikisource and Wikipedia CC BY-SA 4.0; ВЕСУМ CC BY-NC-SA 4.0 (non-commercial); UD Ukrainian-IU and BRUK CC BY-NC-SA 4.0 (non-commercial); UD ParlaMint CC BY-SA 4.0; Tatoeba CC BY 2.0 FR; Leipzig CC BY 4.0; MFA CC BY 4.0; ipa-uk MIT; stress dictionaries undeclared; UberText 2 frequencies and fiction sentences under its research/fair-use terms (fiction is third-party copyrighted text)",
+      "license": "CC BY-SA 4.0",
       "attribution": "СУМ-11 (Інститут мовознавства НАН України) and the foreign-word, phraseological and mythology dictionaries from the StarDict Ukrainian bundle; Ukrainian Wiktionary contributors; ВЕСУМ/dict_uk by A. Rysin and contributors, via UniMorph; stress and heteronym data derived from ULIF «Словники України» (lang-uk); ipa-uk (lang-uk); Montreal Forced Aligner Ukrainian dictionary; English Wiktionary contributors via Kaikki.org (Ukrainian text, forms, tags and IPA only); Tatoeba contributors; Universal Dependencies UD Ukrainian-IU and ParlaMint; BRUK (brown-uk); Leipzig Corpora Collection (Universität Leipzig); Ukrainian Wikiquote and Wikisource contributors; Ukrainian Wikipedia contributors and the fiction libraries collected in UberText 2.0 (D. Chaplynskyi, lang-uk)",
       "databaseSHA256": "711174b4071a5dab78a7248f0eff0f70c2fd921511f4546796b0c6acba02a8be",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.14/neoanki.dictionary.uk-uk.manifest.json",
-          "size": 2988,
-          "sha256": "c5320a0a330af10780ac4dde06f1a8b10f35e972e7063e0e87a8662214eb4d5c",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.16/neoanki.dictionary.uk-uk.manifest.json",
+          "size": 2501,
+          "sha256": "b7ab81fbda333751a894053e29e18bc29c5207c23a5d2873dd4b1b3aee3058ce",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.14/neoanki.dictionary.uk-uk.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.16/neoanki.dictionary.uk-uk.lexicon.sqlite.gz",
           "size": 350068736,
           "sha256": "711174b4071a5dab78a7248f0eff0f70c2fd921511f4546796b0c6acba02a8be",
           "compression": "gzip",
@@ -520,15 +573,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.14/neoanki.dictionary.uk-uk.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.16/neoanki.dictionary.uk-uk.jsonl.gz",
         "size": 1414950364,
         "sha256": "f6a35df92d8c4012fda6013c2f2003a5a4faf5eddbede86c1d8eda7b0c33137b",
         "compression": "gzip",
         "compressedSize": 173753221,
         "compressedSHA256": "e2ac13503144aaf200d7c432a6580988bed9f2308e6272a8316a8ee744f1e21a",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.14/neoanki.dictionary.uk-uk.metadata.json",
-        "metadataSize": 2963,
-        "metadataSHA256": "e84ec1917e00e000f1a1f7dc857f4380fa4c2364552748848c5c6756486b2e45"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.uk-uk-2026.12.16/neoanki.dictionary.uk-uk.metadata.json",
+        "metadataSize": 2476,
+        "metadataSHA256": "53177fd1cafcea7fdc8838ab417cca3129b28b83f9af13933511b77d479fe4bb"
       }
     },
     {
@@ -547,23 +600,23 @@
         "pronunciation"
       ],
       "packFormatVersion": 2,
-      "version": "2026.12.16",
+      "version": "2026.12.16.1",
       "entryCount": 189133,
-      "license": "CC-CEDICT CC BY-SA 4.0; English Wiktionary CC BY-SA 4.0 and GFDL; Unihan Unicode License v3; Tatoeba CC BY 2.0 FR (CC0 where marked); Wikimedia CC BY-SA 4.0; WikiMatrix CC BY-SA 4.0; wordfreq data CC BY-SA 4.0 (SUBTLEX is freely available data)",
+      "license": "CC BY-SA 4.0",
       "attribution": "CC-CEDICT contributors, published by MDBG, based on CEDICT by Paul Andrew Denisowski; Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Unihan Database, Unicode, Inc.; Tatoeba contributors; Wikimedia Content Translation parallel text; WikiMatrix by Holger Schwenk et al. (Facebook AI), from Wikipedia; both via OPUS (Jörg Tiedemann); wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018 and SUBTLEX-CH (Qing Cai and Marc Brysbaert), NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and the Jieba word list",
       "sourceURL": "https://cc-cedict.org/wiki/",
       "databaseSHA256": "33dfde54502c807de8ffdd0de0c1865753a16ee1c08006592204e77692794358",
       "files": [
         {
           "path": "manifest.json",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.zh-en-2026.12.16/neoanki.dictionary.zh-en.manifest.json",
-          "size": 2257,
-          "sha256": "d6f46ba0710e712c73a2fbdb6c640b7f6afd260239ceb432443b41818c18fc49",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.zh-en-2026.12.16.1/neoanki.dictionary.zh-en.manifest.json",
+          "size": 2025,
+          "sha256": "a7099ebb0086c6defb473bc6abd2a4a9cc7b784fb7dcfc959cfa1b35c10dec88",
           "compression": "none"
         },
         {
           "path": "lexicon.sqlite",
-          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.zh-en-2026.12.16/neoanki.dictionary.zh-en.lexicon.sqlite.gz",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.zh-en-2026.12.16.1/neoanki.dictionary.zh-en.lexicon.sqlite.gz",
           "size": 183296000,
           "sha256": "33dfde54502c807de8ffdd0de0c1865753a16ee1c08006592204e77692794358",
           "compression": "gzip",
@@ -572,15 +625,15 @@
         }
       ],
       "text": {
-        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.zh-en-2026.12.16/neoanki.dictionary.zh-en.jsonl.gz",
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.zh-en-2026.12.16.1/neoanki.dictionary.zh-en.jsonl.gz",
         "size": 982198830,
         "sha256": "6c6363f68b58f03f6f80e2a3b34cf94526d3bf92c996330348d88e564a7e2983",
         "compression": "gzip",
         "compressedSize": 98806311,
         "compressedSHA256": "56178cf6008681d902291d4894fcdafc22de8ecc23dc4dfd6a435f0d8f47b597",
-        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.zh-en-2026.12.16/neoanki.dictionary.zh-en.metadata.json",
-        "metadataSize": 2232,
-        "metadataSHA256": "615dc7390fac9f8c61ec3ab38450a8e709688f4961a751dc5c7f363b25d510a2"
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.zh-en-2026.12.16.1/neoanki.dictionary.zh-en.metadata.json",
+        "metadataSize": 2000,
+        "metadataSHA256": "6fe20728dc6d55db0dacd8ad62185ebec9968f140991e638b2b97f2e50c707bc"
       }
     }
   ]

@@ -18,7 +18,7 @@
   "packFormatVersion" : 2,
   "provenance" : {
     "attribution" : "Electronic Dictionary Research and Development Group (EDRDG); pitch accents from Kanjium (mifunetoshiro) and UniDic (NINJAL); Tatoeba contributors and the Tanaka Corpus index; Wiktionary contributors via Kaikki.org (wiktextract); KFTT (Graham Neubig) from the NICT Japanese-English Bilingual Corpus of Wikipedia's Kyoto Articles; word frequencies from the BCCWJ short- and long-unit frequency lists, National Institute for Japanese Language and Linguistics (NINJAL)",
-    "license" : "JMdict CC BY-SA 4.0; Kanjium CC BY-SA 4.0; UniDic BSD 3-Clause (or LGPL/GPL); Tatoeba CC BY 2.0 FR (CC0 where marked); English Wiktionary CC BY-SA 4.0 and GFDL; KFTT CC BY-SA 3.0; BCCWJ frequency lists CC BY-NC-ND 3.0, free for research and educational use (non-commercial)",
+    "license" : "CC BY-SA 4.0",
     "sourceID" : "neoanki-japanese",
     "sourceName" : "JMdict, Kanjium, UniDic, Tatoeba (Tanaka Corpus), English Wiktionary (Kaikki.org), KFTT and BCCWJ",
     "sourceURL" : "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"

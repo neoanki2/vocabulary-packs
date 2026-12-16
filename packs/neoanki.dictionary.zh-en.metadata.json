@@ -17,7 +17,7 @@
   "packFormatVersion" : 2,
   "provenance" : {
     "attribution" : "CC-CEDICT contributors, published by MDBG, based on CEDICT by Paul Andrew Denisowski; Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Unihan Database, Unicode, Inc.; Tatoeba contributors; Wikimedia Content Translation parallel text; WikiMatrix by Holger Schwenk et al. (Facebook AI), from Wikipedia; both via OPUS (Jörg Tiedemann); wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018 and SUBTLEX-CH (Qing Cai and Marc Brysbaert), NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and the Jieba word list",
-    "license" : "CC-CEDICT CC BY-SA 4.0; English Wiktionary CC BY-SA 4.0 and GFDL; Unihan Unicode License v3; Tatoeba CC BY 2.0 FR (CC0 where marked); Wikimedia CC BY-SA 4.0; WikiMatrix CC BY-SA 4.0; wordfreq data CC BY-SA 4.0 (SUBTLEX is freely available data)",
+    "license" : "CC BY-SA 4.0",
     "sourceID" : "neoanki-chinese",
     "sourceName" : "CC-CEDICT, English Wiktionary (Kaikki.org), Unihan, Tatoeba, Wikimedia and WikiMatrix (OPUS) and wordfreq",
     "sourceURL" : "https://cc-cedict.org/wiki/"

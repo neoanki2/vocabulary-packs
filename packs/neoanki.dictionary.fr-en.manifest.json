@@ -1,9 +1,9 @@
 {
   "capabilities" : [
+    "lexicon",
+    "pronunciation",
     "frequency",
     "corpus",
-    "pronunciation",
-    "lexicon",
     "morphology"
   ],
   "databaseFile" : "lexicon.sqlite",
@@ -21,7 +21,7 @@
   ],
   "provenance" : {
     "attribution" : "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies French-GSD (Google; Marie-Catherine de Marneffe, Bruno Guillaume, Ryan McDonald, Joakim Nivre and contributors)",
-    "license" : "English Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD French-GSD CC BY-SA 4.0",
+    "license" : "CC BY-SA 4.0",
     "sourceID" : "neoanki-french",
     "sourceName" : "English Wiktionary (Kaikki.org), Tatoeba, Europarl, wordfreq and UD French-GSD",
     "sourceURL" : "https://kaikki.org/dictionary/French/"

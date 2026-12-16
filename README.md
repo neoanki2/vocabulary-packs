@@ -22,17 +22,18 @@ the same way as a pack imported from a file.
 
 | Pack | ID | Language → meanings | Entries | Version | Binary download | Text download |
 |---|---|---|---:|---|---:|---:|
-| NeoAnki German–English Dictionary | `neoanki.dictionary.de-en` | German → English | 155,975 | 2026.12.16 | 96 MB (133 MB installed) | 68 MB |
-| NeoAnki English Dictionary | `neoanki.dictionary.en-en` | English → English | 763,075 | 2026.12.14 | 318 MB (405 MB installed) | 212 MB |
-| NeoAnki Spanish–English Dictionary | `neoanki.dictionary.es-en` | Spanish → English | 128,527 | 2026.12.16 | 76 MB (111 MB installed) | 54 MB |
-| NeoAnki French–English Dictionary | `neoanki.dictionary.fr-en` | French → English | 102,844 | 2026.12.16 | 50 MB (66 MB installed) | 35 MB |
-| NeoAnki Italian–English Dictionary | `neoanki.dictionary.it-en` | Italian → English | 168,554 | 2026.12.16 | 82 MB (118 MB installed) | 56 MB |
-| NeoAnki Japanese–English Dictionary | `neoanki.dictionary.ja-en` | Japanese → English | 220,668 | 2026.12.14 | 56 MB (80 MB installed) | 39 MB |
-| NeoAnki Dutch–English Dictionary | `neoanki.dictionary.nl-en` | Dutch → English | 82,875 | 2026.12.16 | 39 MB (49 MB installed) | 27 MB |
-| NeoAnki Polish–Ukrainian Dictionary | `neoanki.dictionary.pl-uk` | Polish → Ukrainian | 39,367 | 2026.12.16 | 35 MB (53 MB installed) | 25 MB |
-| NeoAnki Portuguese–English Dictionary | `neoanki.dictionary.pt-en` | Portuguese → English | 85,162 | 2026.12.16 | 54 MB (72 MB installed) | 40 MB |
-| NeoAnki Ukrainian Dictionary | `neoanki.dictionary.uk-uk` | Ukrainian → Ukrainian | 197,916 | 2026.12.14 | 246 MB (350 MB installed) | 174 MB |
-| NeoAnki Chinese–English Dictionary | `neoanki.dictionary.zh-en` | Chinese → English | 189,133 | 2026.12.16 | 141 MB (183 MB installed) | 99 MB |
+| NeoAnki German–English Dictionary | `neoanki.dictionary.de-en` | German → English | 155,975 | 2026.12.16.1 | 96 MB (133 MB installed) | 68 MB |
+| NeoAnki English Dictionary | `neoanki.dictionary.en-en` | English → English | 763,075 | 2026.12.16 | 318 MB (405 MB installed) | 212 MB |
+| NeoAnki English–Ukrainian Dictionary | `neoanki.dictionary.en-uk` | English → Ukrainian | 98,570 | 2026.12.16 | 51 MB (64 MB installed) | 40 MB |
+| NeoAnki Spanish–English Dictionary | `neoanki.dictionary.es-en` | Spanish → English | 128,527 | 2026.12.16.1 | 76 MB (111 MB installed) | 54 MB |
+| NeoAnki French–English Dictionary | `neoanki.dictionary.fr-en` | French → English | 102,844 | 2026.12.16.1 | 50 MB (66 MB installed) | 35 MB |
+| NeoAnki Italian–English Dictionary | `neoanki.dictionary.it-en` | Italian → English | 168,554 | 2026.12.16.1 | 82 MB (118 MB installed) | 56 MB |
+| NeoAnki Japanese–English Dictionary | `neoanki.dictionary.ja-en` | Japanese → English | 220,668 | 2026.12.16 | 56 MB (80 MB installed) | 39 MB |
+| NeoAnki Dutch–English Dictionary | `neoanki.dictionary.nl-en` | Dutch → English | 82,875 | 2026.12.16.1 | 39 MB (49 MB installed) | 27 MB |
+| NeoAnki Polish–Ukrainian Dictionary | `neoanki.dictionary.pl-uk` | Polish → Ukrainian | 39,367 | 2026.12.16.1 | 35 MB (53 MB installed) | 25 MB |
+| NeoAnki Portuguese–English Dictionary | `neoanki.dictionary.pt-en` | Portuguese → English | 85,162 | 2026.12.16.1 | 54 MB (72 MB installed) | 40 MB |
+| NeoAnki Ukrainian Dictionary | `neoanki.dictionary.uk-uk` | Ukrainian → Ukrainian | 197,916 | 2026.12.16 | 246 MB (350 MB installed) | 174 MB |
+| NeoAnki Chinese–English Dictionary | `neoanki.dictionary.zh-en` | Chinese → English | 189,133 | 2026.12.16.1 | 141 MB (183 MB installed) | 99 MB |
 
 Each pack version is a GitHub Release tagged `<id>-<version>`. Its assets are:
 
@@ -45,8 +46,10 @@ Each pack version is a GitHub Release tagged `<id>-<version>`. Its assets are:
 
 [`packs/`](packs) keeps each current pack's manifest and metadata under review.
 
-**Licenses differ per pack, and some data is non-commercial or for personal use only.** Read
-[NOTICE.md](NOTICE.md) before you redistribute a pack or use it commercially.
+## License
+
+Every pack is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+([full text](CC-BY-SA-4.0.txt)). [NOTICE.md](NOTICE.md) credits the sources each pack is derived from.
 
 ## Convert between text and binary
 
@@ -76,7 +79,7 @@ command-line option overrides its metadata field. `swift run neoanki-vocab help`
 command. The pack format and the JSONL schema are documented in NeoAnki2's
 [`docs/OFFLINE_VOCABULARY.md`](https://github.com/neoanki2/neoanki2/blob/main/docs/OFFLINE_VOCABULARY.md).
 The source pipelines that build these packs are maintained separately and not published; each
-pack's manifest and `NOTICE.md` list its sources and terms.
+pack's manifest and `NOTICE.md` credit its sources.
 
 ## Publish a pack
 
