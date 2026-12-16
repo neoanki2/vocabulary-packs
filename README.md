@@ -22,9 +22,13 @@ the same way as a pack imported from a file.
 
 | Pack | ID | Language → meanings | Entries | Version | Binary download | Text download |
 |---|---|---|---:|---|---:|---:|
+| NeoAnki German–English Dictionary | `neoanki.dictionary.de-en` | German → English | 155,975 | 2026.12.16 | 96 MB (133 MB installed) | 68 MB |
 | NeoAnki English Dictionary | `neoanki.dictionary.en-en` | English → English | 763,075 | 2026.12.14 | 318 MB (405 MB installed) | 212 MB |
 | NeoAnki Spanish–English Dictionary | `neoanki.dictionary.es-en` | Spanish → English | 128,527 | 2026.12.16 | 76 MB (111 MB installed) | 54 MB |
+| NeoAnki French–English Dictionary | `neoanki.dictionary.fr-en` | French → English | 102,844 | 2026.12.16 | 50 MB (66 MB installed) | 35 MB |
+| NeoAnki Italian–English Dictionary | `neoanki.dictionary.it-en` | Italian → English | 168,554 | 2026.12.16 | 82 MB (118 MB installed) | 56 MB |
 | NeoAnki Japanese–English Dictionary | `neoanki.dictionary.ja-en` | Japanese → English | 220,668 | 2026.12.14 | 56 MB (80 MB installed) | 39 MB |
+| NeoAnki Portuguese–English Dictionary | `neoanki.dictionary.pt-en` | Portuguese → English | 85,162 | 2026.12.16 | 54 MB (72 MB installed) | 40 MB |
 | NeoAnki Ukrainian Dictionary | `neoanki.dictionary.uk-uk` | Ukrainian → Ukrainian | 197,916 | 2026.12.14 | 246 MB (350 MB installed) | 174 MB |
 
 Each pack version is a GitHub Release tagged `<id>-<version>`. Its assets are:

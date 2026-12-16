@@ -3,6 +3,59 @@
   "formatVersion": 1,
   "packs": [
     {
+      "id": "neoanki.dictionary.de-en",
+      "title": "NeoAnki German–English Dictionary",
+      "summary": "English meanings, parts of speech and noun genders from English Wiktionary; IPA from English and German Wiktionary; inflected and variant forms; Wiktionary usage examples and quotations with English translations; Tatoeba sentences with every English translation, linked to the sense their English names; Europarl sentence pairs for entries with few other examples; wordfreq word frequencies split between homographs by UD German-GSD.",
+      "targetLanguage": "de",
+      "hostLanguage": "en",
+      "languages": [
+        "de"
+      ],
+      "capabilities": [
+        "corpus",
+        "frequency",
+        "lexicon",
+        "morphology",
+        "pronunciation"
+      ],
+      "packFormatVersion": 2,
+      "version": "2026.12.16",
+      "entryCount": 155975,
+      "license": "English and German Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD German-GSD CC BY-SA 4.0",
+      "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and German editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies German-GSD (Google; Slav Petrov, Wolfgang Seeker, Ryan McDonald, Joakim Nivre, Daniel Zeman and contributors)",
+      "sourceURL": "https://kaikki.org/dictionary/German/",
+      "databaseSHA256": "31852b8c1b5bfa881248c6cfc8b3c4aab137ef236173f0d6ee8a84b7d8fa37dd",
+      "files": [
+        {
+          "path": "manifest.json",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16/neoanki.dictionary.de-en.manifest.json",
+          "size": 1992,
+          "sha256": "347f359aeda6781f22f3f34d2659a0f3878c8b2b8bd0d7329950d2940089d81d",
+          "compression": "none"
+        },
+        {
+          "path": "lexicon.sqlite",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16/neoanki.dictionary.de-en.lexicon.sqlite.gz",
+          "size": 132546560,
+          "sha256": "31852b8c1b5bfa881248c6cfc8b3c4aab137ef236173f0d6ee8a84b7d8fa37dd",
+          "compression": "gzip",
+          "compressedSize": 95700606,
+          "compressedSHA256": "c2ea93805cf85b24f632d0193225e206517a0ec2448930c540932b3464fc1d39"
+        }
+      ],
+      "text": {
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16/neoanki.dictionary.de-en.jsonl.gz",
+        "size": 888132790,
+        "sha256": "94c5ff14bea1ca6837f87efdb709f2cbd213b909ebd0209f3c5f0cab81007008",
+        "compression": "gzip",
+        "compressedSize": 68133767,
+        "compressedSHA256": "ff3406474061541458015dc8fc0635d66847555211addfd81077e05fbb5be516",
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.de-en-2026.12.16/neoanki.dictionary.de-en.metadata.json",
+        "metadataSize": 1967,
+        "metadataSHA256": "eb5eeb234cdd8b9e85ae7eee424f3c765f3e2c11c989846e59670e936dc77db3"
+      }
+    },
+    {
       "id": "neoanki.dictionary.en-en",
       "title": "NeoAnki English Dictionary",
       "summary": "English meanings, examples and quotations from Open English WordNet 2025 and English Wiktionary; sense-tagged SemCor sentences and WordNet Gloss Corpus uses; Tatoeba and Wikipedia sentences for single-sense words; IPA by accent and enPR; CMUdict US and Britfone UK pronunciations; inflections; OANC and wordfreq word frequencies.",
@@ -109,6 +162,112 @@
       }
     },
     {
+      "id": "neoanki.dictionary.fr-en",
+      "title": "NeoAnki French–English Dictionary",
+      "summary": "English meanings, parts of speech and noun genders from English Wiktionary; IPA; inflected and variant forms; Wiktionary usage examples and quotations with English translations; Tatoeba sentences with every English translation, linked to the sense their English names; Europarl sentence pairs for entries with few other examples; wordfreq word frequencies split between homographs by UD French-GSD.",
+      "targetLanguage": "fr",
+      "hostLanguage": "en",
+      "languages": [
+        "fr"
+      ],
+      "capabilities": [
+        "corpus",
+        "frequency",
+        "lexicon",
+        "morphology",
+        "pronunciation"
+      ],
+      "packFormatVersion": 2,
+      "version": "2026.12.16",
+      "entryCount": 102844,
+      "license": "English Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD French-GSD CC BY-SA 4.0",
+      "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies French-GSD (Google; Marie-Catherine de Marneffe, Bruno Guillaume, Ryan McDonald, Joakim Nivre and contributors)",
+      "sourceURL": "https://kaikki.org/dictionary/French/",
+      "databaseSHA256": "aeb945b746f9514459beb0d4fd612ff848e6689aec9dde9ac2c84a97f696266e",
+      "files": [
+        {
+          "path": "manifest.json",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16/neoanki.dictionary.fr-en.manifest.json",
+          "size": 1908,
+          "sha256": "76884b56ea7489d9d4d762b4132c320a92f5d99bb967e597bb829635d20500d6",
+          "compression": "none"
+        },
+        {
+          "path": "lexicon.sqlite",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16/neoanki.dictionary.fr-en.lexicon.sqlite.gz",
+          "size": 65814528,
+          "sha256": "aeb945b746f9514459beb0d4fd612ff848e6689aec9dde9ac2c84a97f696266e",
+          "compression": "gzip",
+          "compressedSize": 49939542,
+          "compressedSHA256": "03dd5d87917c01aefd6caadbb5ae204c0c021709e2f03098dfa98f2ae4fa9bf4"
+        }
+      ],
+      "text": {
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16/neoanki.dictionary.fr-en.jsonl.gz",
+        "size": 384459014,
+        "sha256": "5d59aef649e2e142663b8aedf40fef02162d997c9f84106d2d4dc259157382d2",
+        "compression": "gzip",
+        "compressedSize": 34943828,
+        "compressedSHA256": "975f9d5e9f8e83eb6eff8ae0ac3165b3c94522dedfe857e3d00a2f90d6affc8e",
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.fr-en-2026.12.16/neoanki.dictionary.fr-en.metadata.json",
+        "metadataSize": 1883,
+        "metadataSHA256": "170911b933fb1d39bbc37faae5711e91f77ee3a9aec51641984426393b1ca0b9"
+      }
+    },
+    {
+      "id": "neoanki.dictionary.it-en",
+      "title": "NeoAnki Italian–English Dictionary",
+      "summary": "English meanings, parts of speech and noun genders from English Wiktionary; IPA from English and Italian Wiktionary; inflected and variant forms; Wiktionary usage examples and quotations with English translations; Tatoeba sentences with every English translation, linked to the sense their English names; Europarl sentence pairs for entries with few other examples; wordfreq word frequencies split between homographs by UD Italian-ParlaMint, MarkIT and TWITTIRO.",
+      "targetLanguage": "it",
+      "hostLanguage": "en",
+      "languages": [
+        "it"
+      ],
+      "capabilities": [
+        "corpus",
+        "frequency",
+        "lexicon",
+        "morphology",
+        "pronunciation"
+      ],
+      "packFormatVersion": 2,
+      "version": "2026.12.16",
+      "entryCount": 168554,
+      "license": "English and Italian Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Italian-ParlaMint and Italian-TWITTIRO CC BY-SA 4.0; UD Italian-MarkIT CC BY 4.0",
+      "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Italian (Wikizionario) editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Italian-ParlaMint (Chiara Alzetta, Marta Sartor, Simonetta Montemagni, Giulia Venturi), Italian-MarkIT (Teresa Paccosi, Alessio Palmero Aprosio, Sara Tonelli) and Italian-TWITTIRO (Alessandra T. Cignarella, Cristina Bosco, Manuela Sanguinetti)",
+      "sourceURL": "https://kaikki.org/dictionary/Italian/",
+      "databaseSHA256": "1fdffccd81145e4f445a4fe42cd5792f279cc8771ec7cc7d873b6d173fffb180",
+      "files": [
+        {
+          "path": "manifest.json",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16/neoanki.dictionary.it-en.manifest.json",
+          "size": 2240,
+          "sha256": "9d3dd87018b4f0ce09e1bd971b919109cb539786cf3467841fc5ac1e86ac81d9",
+          "compression": "none"
+        },
+        {
+          "path": "lexicon.sqlite",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16/neoanki.dictionary.it-en.lexicon.sqlite.gz",
+          "size": 117817344,
+          "sha256": "1fdffccd81145e4f445a4fe42cd5792f279cc8771ec7cc7d873b6d173fffb180",
+          "compression": "gzip",
+          "compressedSize": 81606645,
+          "compressedSHA256": "c951432f02f4177de532c417ec7a8c2db9ac770251078dcc925c433b771c9b04"
+        }
+      ],
+      "text": {
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16/neoanki.dictionary.it-en.jsonl.gz",
+        "size": 673396559,
+        "sha256": "4b21b814a9d535f75071c5f5d906021f892261ea7a87116fa740e215578ea407",
+        "compression": "gzip",
+        "compressedSize": 55667260,
+        "compressedSHA256": "2ac742c30c255ce1637d7a09e8cb684e3b8ceda49702a28654ef425438b34bee",
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.it-en-2026.12.16/neoanki.dictionary.it-en.metadata.json",
+        "metadataSize": 2215,
+        "metadataSHA256": "041927323e15ddf21f7d615d46c05e16b56711ea2b022cdea0604a89e72bd86a"
+      }
+    },
+    {
       "id": "neoanki.dictionary.ja-en",
       "title": "NeoAnki Japanese–English Dictionary",
       "summary": "JMdict English meanings and parts of speech; kana readings and Tokyo pitch accent (Kanjium, UniDic); sense-linked Tatoeba, English Wiktionary and KFTT examples with English translations; BCCWJ short- and long-unit word frequencies.",
@@ -159,6 +318,59 @@
         "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.ja-en-2026.12.14/neoanki.dictionary.ja-en.metadata.json",
         "metadataSize": 1801,
         "metadataSHA256": "ac0fa4782f0a247d9fcec2270fe3b0d21b133a59be39f9e910fb522e3f13f3b8"
+      }
+    },
+    {
+      "id": "neoanki.dictionary.pt-en",
+      "title": "NeoAnki Portuguese–English Dictionary",
+      "summary": "English meanings, parts of speech and noun genders from English Wiktionary; IPA from English and Portuguese Wiktionary; inflected and variant forms; Wiktionary usage examples and quotations with English translations; Tatoeba sentences with every English translation, linked to the sense their English names; Europarl sentence pairs for entries with few other examples; wordfreq word frequencies split between homographs by UD Portuguese-Bosque and Portuguese-Porttinari.",
+      "targetLanguage": "pt",
+      "hostLanguage": "en",
+      "languages": [
+        "pt"
+      ],
+      "capabilities": [
+        "corpus",
+        "frequency",
+        "lexicon",
+        "morphology",
+        "pronunciation"
+      ],
+      "packFormatVersion": 2,
+      "version": "2026.12.16",
+      "entryCount": 85162,
+      "license": "English and Portuguese Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Portuguese-Bosque CC BY-SA 4.0; UD Portuguese-Porttinari CC BY 4.0",
+      "attribution": "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Portuguese (Wikcionário) editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Portuguese-Bosque (Alexandre Rademaker, Cláudia Freitas, Eckhard Bick, Valeria de Paiva and contributors) and Portuguese-Porttinari (Magali Sanches Duran, Lucelene Lopes, Maria das Graças Volpe Nunes, Thiago Alexandre Salgueiro Pardo)",
+      "sourceURL": "https://kaikki.org/dictionary/Portuguese/",
+      "databaseSHA256": "cb199c54a215c95f9621a9b7d1a3d2a5d38a6bfe5a02779bce9929cbed511ee7",
+      "files": [
+        {
+          "path": "manifest.json",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16/neoanki.dictionary.pt-en.manifest.json",
+          "size": 2247,
+          "sha256": "943d479fc14b02aff971511bf9eb544b51d108f7fbb668d90426134b65550132",
+          "compression": "none"
+        },
+        {
+          "path": "lexicon.sqlite",
+          "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16/neoanki.dictionary.pt-en.lexicon.sqlite.gz",
+          "size": 72089600,
+          "sha256": "cb199c54a215c95f9621a9b7d1a3d2a5d38a6bfe5a02779bce9929cbed511ee7",
+          "compression": "gzip",
+          "compressedSize": 54140047,
+          "compressedSHA256": "52339ee2b15336b74596f33732e01d6ca3d0ecebbfd030f8554e95c4f5c452c5"
+        }
+      ],
+      "text": {
+        "url": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16/neoanki.dictionary.pt-en.jsonl.gz",
+        "size": 486080215,
+        "sha256": "25996fcad4ef31d799abec6a2dcac88a5634f54e4b6c588be69b36cb6612e391",
+        "compression": "gzip",
+        "compressedSize": 39757451,
+        "compressedSHA256": "aa10d78c276b625921ccf6deb09954dd6a5c0004595ce66f13810609abea2cf8",
+        "metadataURL": "https://github.com/neoanki2/vocabulary-packs/releases/download/neoanki.dictionary.pt-en-2026.12.16/neoanki.dictionary.pt-en.metadata.json",
+        "metadataSize": 2222,
+        "metadataSHA256": "bb5b96e7c613e50f8c4cae0365116adfaf4f9cb674f65bc04c7487545dd2a6c1"
       }
     },
     {

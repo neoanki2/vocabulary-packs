@@ -1,0 +1,32 @@
+{
+  "capabilities" : [
+    "pronunciation",
+    "morphology",
+    "frequency",
+    "corpus",
+    "lexicon"
+  ],
+  "databaseFile" : "lexicon.sqlite",
+  "databaseSHA256" : "cb199c54a215c95f9621a9b7d1a3d2a5d38a6bfe5a02779bce9929cbed511ee7",
+  "entryCount" : 85162,
+  "format" : "neoanki-vocabulary-pack",
+  "formatVersion" : 2,
+  "hostLanguage" : "en",
+  "id" : "neoanki.dictionary.pt-en",
+  "languages" : [
+    "pt"
+  ],
+  "mediaFiles" : [
+
+  ],
+  "provenance" : {
+    "attribution" : "Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Portuguese (Wikcionário) editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Portuguese-Bosque (Alexandre Rademaker, Cláudia Freitas, Eckhard Bick, Valeria de Paiva and contributors) and Portuguese-Porttinari (Magali Sanches Duran, Lucelene Lopes, Maria das Graças Volpe Nunes, Thiago Alexandre Salgueiro Pardo)",
+    "license" : "English and Portuguese Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Portuguese-Bosque CC BY-SA 4.0; UD Portuguese-Porttinari CC BY 4.0",
+    "sourceID" : "neoanki-portuguese",
+    "sourceName" : "English and Portuguese Wiktionary (Kaikki.org), Tatoeba, Europarl, wordfreq and UD Portuguese treebanks",
+    "sourceURL" : "https://kaikki.org/dictionary/Portuguese/"
+  },
+  "summary" : "English meanings, parts of speech and noun genders from English Wiktionary; IPA from English and Portuguese Wiktionary; inflected and variant forms; Wiktionary usage examples and quotations with English translations; Tatoeba sentences with every English translation, linked to the sense their English names; Europarl sentence pairs for entries with few other examples; wordfreq word frequencies split between homographs by UD Portuguese-Bosque and Portuguese-Porttinari.",
+  "targetLanguage" : "pt",
+  "title" : "NeoAnki Portuguese–English Dictionary"
+}

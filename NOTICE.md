@@ -8,6 +8,12 @@ before you redistribute a pack or build on it.
 
 The `neoanki2` submodule and `Scripts/neoanki-vocab` run NeoAnki2's own pack code, under NeoAnki2's terms.
 
+## NeoAnki German–English Dictionary (`neoanki.dictionary.de-en`)
+
+**Sources:** Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and German editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies German-GSD (Google; Slav Petrov, Wolfgang Seeker, Ryan McDonald, Joakim Nivre, Daniel Zeman and contributors)
+
+**License terms:** English and German Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD German-GSD CC BY-SA 4.0
+
 ## NeoAnki English Dictionary (`neoanki.dictionary.en-en`)
 
 **Sources:** Open English WordNet Community, derived from Princeton WordNet; Wiktionary contributors via Kaikki.org (wiktextract); SemCor 3.0, Princeton University, WordNet 3.0 mapping by Rada Mihalcea; Princeton WordNet Gloss Corpus; Tatoeba contributors; Wikipedia contributors, sentences from the Leipzig Corpora Collection (eng_wikipedia_2016_1M); Carnegie Mellon University Pronouncing Dictionary; Britfone by Jose Llarena; usage counts from the OANC word list by Lingevo and Princeton WordNet 3.1 SemCor; wordfreq by Robyn Speer, with SUBTLEX-US and SUBTLEX-UK by Marc Brysbaert et al., OpenSubtitles 2018, Google Books Ngrams, Wikipedia, the Leeds Internet Corpus, ParaCrawl, Reddit and Twitter
@@ -25,6 +31,24 @@ The `neoanki2` submodule and `Scripts/neoanki-vocab` run NeoAnki2's own pack cod
 **Sources:** Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Spanish-AnCora (CLiC, Universitat de Barcelona)
 
 **License terms:** English Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Spanish-AnCora CC BY 4.0
+
+## NeoAnki French–English Dictionary (`neoanki.dictionary.fr-en`)
+
+**Sources:** Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen); Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies French-GSD (Google; Marie-Catherine de Marneffe, Bruno Guillaume, Ryan McDonald, Joakim Nivre and contributors)
+
+**License terms:** English Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD French-GSD CC BY-SA 4.0
+
+## NeoAnki Italian–English Dictionary (`neoanki.dictionary.it-en`)
+
+**Sources:** Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Italian (Wikizionario) editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Italian-ParlaMint (Chiara Alzetta, Marta Sartor, Simonetta Montemagni, Giulia Venturi), Italian-MarkIT (Teresa Paccosi, Alessio Palmero Aprosio, Sara Tonelli) and Italian-TWITTIRO (Alessandra T. Cignarella, Cristina Bosco, Manuela Sanguinetti)
+
+**License terms:** English and Italian Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Italian-ParlaMint and Italian-TWITTIRO CC BY-SA 4.0; UD Italian-MarkIT CC BY 4.0
+
+## NeoAnki Portuguese–English Dictionary (`neoanki.dictionary.pt-en`)
+
+**Sources:** Wiktionary contributors via Kaikki.org (wiktextract, Tatu Ylonen), English and Portuguese (Wikcionário) editions; Tatoeba contributors; European Parliament proceedings, Europarl corpus by Philipp Koehn; wordfreq by Robyn Speer (Exquisite Corpus), with data from Wikipedia, OpenSubtitles 2018, NewsCrawl 2014 and GlobalVoices, Google Books Ngrams 2012, OSCAR web text, Twitter and Reddit; Universal Dependencies Portuguese-Bosque (Alexandre Rademaker, Cláudia Freitas, Eckhard Bick, Valeria de Paiva and contributors) and Portuguese-Porttinari (Magali Sanches Duran, Lucelene Lopes, Maria das Graças Volpe Nunes, Thiago Alexandre Salgueiro Pardo)
+
+**License terms:** English and Portuguese Wiktionary CC BY-SA 4.0 and GFDL; Tatoeba CC BY 2.0 FR (CC0 where marked); Europarl: no known copyright restrictions, European Parliament reuse with source acknowledged; wordfreq data CC BY-SA 4.0; UD Portuguese-Bosque CC BY-SA 4.0; UD Portuguese-Porttinari CC BY 4.0
 
 ## NeoAnki Ukrainian Dictionary (`neoanki.dictionary.uk-uk`)
 
